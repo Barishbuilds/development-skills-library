@@ -1,6 +1,6 @@
 # Skills catalog
 
-Release 0.1.0 · 11 installable packages · 299 upstream entries across 34 repositories.
+Release 0.1.1 · 11 installable packages · 299 upstream entries across 34 repositories.
 
 | Status | Count | Meaning |
 | --- | ---: | --- |

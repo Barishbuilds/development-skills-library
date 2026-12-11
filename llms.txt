@@ -1,0 +1,21 @@
+# Development Skills Library
+
+> Reviewed Agent Skills, a pinned upstream index, and task-based routing for UI/UX and software engineering.
+
+Start with the task router and open only the applicable complete Skill instructions and companion files. Local Markdown paths and exact upstream source URLs are recorded in the structured inventory. Client capabilities, permissions and current verification depend on the environment.
+
+## Start here
+
+- [Agent-readable navigation](AGENTS.md): How to scope work and read sources.
+- [Task-to-Skill router](SKILL_ROUTING.md): Design and engineering routes.
+- [Master catalog](MASTER_SKILLS_CATALOG.md): Human-readable index.
+- [Skills manifest](SKILLS_MANIFEST.json): Names, triggers, source pins and companions.
+- [Version and provenance](LIBRARY_VERSION.json): Approved release and checkout distinction.
+- [ChatGPT retrieval router](NOW_PROJECT_SKILL_ROUTER.md): Approved public URLs and fallback.
+- [Installation guide](docs/agents.md): Selective install and rollback.
+
+## Optional
+
+- [Reference notes](docs/reference-notes.md): How to use external sources.
+- [Public research tools](docs/mcp.md): Read-only verification and conditional providers.
+- [Maintenance](docs/maintenance.md): Review and approved release workflow.

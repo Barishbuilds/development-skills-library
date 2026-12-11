@@ -1,0 +1,319 @@
+{
+  "approved_release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "commit": "c3350b4b7a9bc248f9eed4b70d5db1101134693f",
+    "repository": "https://github.com/Barishbuilds/development-skills-library",
+    "validation": {
+      "run": "https://github.com/Barishbuilds/development-skills-library/actions/runs/48738170444",
+      "windows": "passed",
+      "linux": "passed",
+      "macos": "passed",
+      "scope": "Published v0.1.0 Python installer tests and distribution checks. Native client discovery verified in an isolated Windows Codex session only."
+    }
+  },
+  "packages": {
+    "better-layout": [
+      "web",
+      "semantic spacing and responsive grouping",
+      [
+        "better-typography",
+        "interface-evidence"
+      ]
+    ],
+    "better-typography": [
+      "web",
+      "font loading, readable scales, wrapping and typographic details",
+      [
+        "better-layout",
+        "better-colors"
+      ]
+    ],
+    "better-colors": [
+      "web",
+      "semantic color, actual contrast and theme variants",
+      [
+        "better-typography",
+        "interface-evidence"
+      ]
+    ],
+    "better-writing": [
+      "web and native UI",
+      "interface copy, errors and recovery actions",
+      [
+        "reliable-api-review",
+        "interface-evidence"
+      ]
+    ],
+    "design-review": [
+      "web and native UI",
+      "evidence-led review of a screen, responsive layout and accessibility",
+      [
+        "interface-evidence",
+        "better-layout"
+      ]
+    ],
+    "development-routing": [
+      "any supported stack",
+      "skill selection, architecture reviews and project-specific evidence",
+      [
+        "skill-library-maintenance",
+        "interface-evidence"
+      ]
+    ],
+    "interface-evidence": [
+      "web, Flutter and native mobile",
+      "visual hierarchy, accessible interaction and native motion verification",
+      [
+        "design-review",
+        "better-layout"
+      ]
+    ],
+    "reliable-api-review": [
+      "HTTP and service backends",
+      "timeouts, retries, duplicate requests, authorization and idempotency",
+      [
+        "data-consistency-review",
+        "agent-feature-review"
+      ]
+    ],
+    "data-consistency-review": [
+      "databases and distributed systems",
+      "revision handling, synchronization and migrations",
+      [
+        "reliable-api-review"
+      ]
+    ],
+    "agent-feature-review": [
+      "AI and ML integrations",
+      "agent tool authority, evaluation and fallback",
+      [
+        "reliable-api-review",
+        "development-routing"
+      ]
+    ],
+    "skill-library-maintenance": [
+      "Agent Skills clients",
+      "release checks, upstream monitoring and rollback",
+      [
+        "development-routing"
+      ]
+    ]
+  },
+  "upstream": {
+    "musabekisakov-imj/flutter-design-engineer|skills/flutter-motion/SKILL.md": {
+      "description": "Design purposeful Flutter motion with native transitions and explicit interruption behavior.",
+      "disciplines": ["flutter", "motion", "accessibility"],
+      "task_triggers": ["native Flutter animations", "Flutter motion", "reduced motion"],
+      "frameworks": ["Flutter"],
+      "companions": ["references/motion.md"],
+      "complementary_skills": ["interface-evidence"]
+    },
+    "heydamir/unslop|skills/unslop/SKILL.md": {
+      "description": "Review interface composition for generic patterns, competing emphasis and weak product hierarchy.",
+      "disciplines": [
+        "design",
+        "layout",
+        "typography"
+      ],
+      "task_triggers": [
+        "anti-slop",
+        "generic AI-generated UI",
+        "visual hierarchy"
+      ],
+      "frameworks": [
+        "web design source; adapt principles to the actual stack"
+      ],
+      "companions": [
+        "references/signs.md",
+        "references/tokens.md",
+        "references/visuals.md"
+      ],
+      "complementary_skills": [
+        "interface-evidence",
+        "design-review"
+      ]
+    },
+    "nutlope/hallmark|skills/hallmark/SKILL.md": {
+      "description": "Use design intent and product character to guide web interface critique.",
+      "disciplines": [
+        "design",
+        "layout"
+      ],
+      "task_triggers": [
+        "visual craft",
+        "generic AI-generated UI",
+        "brand design"
+      ],
+      "frameworks": [
+        "web"
+      ],
+      "companions": [
+        "references/brand-truth.md",
+        "references/craft.md",
+        "references/layout.md"
+      ],
+      "complementary_skills": [
+        "design-review",
+        "interface-evidence"
+      ]
+    },
+    "jakubkrehel/skills|skills/better-motion/SKILL.md": {
+      "description": "Review transition, drag and reduced-motion behavior for interactive web interfaces.",
+      "disciplines": [
+        "design",
+        "motion",
+        "accessibility"
+      ],
+      "task_triggers": [
+        "web animation",
+        "interruption",
+        "reduced motion"
+      ],
+      "frameworks": [
+        "web"
+      ],
+      "companions": [
+        "transitions.md",
+        "enter-exit.md",
+        "drag.md",
+        "performance.md"
+      ],
+      "complementary_skills": [
+        "interface-evidence"
+      ]
+    },
+    "firebase/agent-skills|skills/firebase-auth-basics/SKILL.md": {
+      "description": "Review Firebase Authentication setup for the actual client SDK and verify the backend authority boundary separately.",
+      "disciplines": [
+        "authentication",
+        "security",
+        "backend",
+        "flutter"
+      ],
+      "task_triggers": [
+        "Firebase authentication",
+        "Firebase authorization",
+        "Firestore rules",
+        "Flutter sign-in"
+      ],
+      "frameworks": [
+        "Firebase and Flutter"
+      ],
+      "companions": [
+        "references/flutter_setup.md",
+        "references/security_rules.md"
+      ],
+      "prerequisites": [
+        "Authorized development project or emulator where runtime checks are needed.",
+        "Match the current client SDK and confirm provider permissions before use."
+      ],
+      "complementary_skills": [
+        "reliable-api-review",
+        "data-consistency-review"
+      ]
+    },
+    "firebase/agent-skills|skills/firebase-firestore/SKILL.md": {
+      "description": "Read Firestore guidance for the relevant SDK and database edition.",
+      "disciplines": [
+        "backend",
+        "databases",
+        "security",
+        "flutter"
+      ],
+      "task_triggers": [
+        "Firebase authorization",
+        "Firestore rules",
+        "Firestore edition",
+        "audit database access"
+      ],
+      "frameworks": [
+        "Firestore Standard and Enterprise",
+        "Flutter"
+      ],
+      "companions": [
+        "references/standard/flutter_setup.md",
+        "references/enterprise/flutter_setup.md",
+        "references/standard/indexes.md"
+      ],
+      "prerequisites": [
+        "Identify the edition and SDK; use an authorized emulator or test environment for experiments."
+      ],
+      "complementary_skills": [
+        "data-consistency-review",
+        "reliable-api-review"
+      ]
+    },
+    "trailofbits/skills|plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor/SKILL.md": {
+      "description": "Review dependency provenance and maintenance signals for defensive supply-chain decisions.",
+      "disciplines": [
+        "security",
+        "supply-chain",
+        "maintenance"
+      ],
+      "task_triggers": [
+        "security review",
+        "software supply-chain risks",
+        "dependency provenance"
+      ],
+      "frameworks": [
+        "dependency review"
+      ],
+      "companions": [],
+      "prerequisites": [
+        "Authorized source and registry read access, isolated environment and reviewed scripts."
+      ],
+      "complementary_skills": [
+        "skill-library-maintenance"
+      ]
+    },
+    "wshobson/agents|plugins/backend-development/skills/api-design-principles/SKILL.md": {
+      "description": "Clarify API contracts, semantics and versioning before implementing an endpoint.",
+      "disciplines": [
+        "api",
+        "backend",
+        "architecture"
+      ],
+      "task_triggers": [
+        "API design",
+        "HTTP contract",
+        "versioning"
+      ],
+      "frameworks": [
+        "HTTP API"
+      ],
+      "companions": [
+        "assets/api-design-checklist.md",
+        "references/rest-best-practices.md",
+        "references/details.md"
+      ],
+      "complementary_skills": [
+        "reliable-api-review"
+      ]
+    },
+    "wshobson/agents|plugins/developer-essentials/skills/error-handling-patterns/SKILL.md": {
+      "description": "Compare error-handling patterns against the service's failure and recovery contract.",
+      "disciplines": [
+        "api",
+        "backend",
+        "reliability"
+      ],
+      "task_triggers": [
+        "timeouts",
+        "retry policy",
+        "duplicate requests",
+        "error handling"
+      ],
+      "frameworks": [
+        "service backends"
+      ],
+      "companions": [
+        "references/details.md"
+      ],
+      "complementary_skills": [
+        "reliable-api-review",
+        "data-consistency-review"
+      ]
+    }
+  }
+}

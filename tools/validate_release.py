@@ -10,16 +10,17 @@ from urllib.parse import quote, unquote, urlsplit
 
 from library import (COMMIT, REPO, ROOT, SHA256, linked, package_registry, read_json,
                      safe_relative, tree_digest, verified_bundle)
+from discovery import OUTPUTS, build_discovery
 
 TOP = {'README.md', 'LICENSE', 'VERSION', 'CONTRIBUTING.md', 'SECURITY.md', 'CHANGELOG.md',
        'THIRD_PARTY_NOTICES.md', 'NOW_PROJECT_SKILL_ROUTER.md', '.gitignore', '.gitattributes',
-       '.github/workflows/validate.yml'}
+       '.github/workflows/validate.yml', 'AGENTS.md', 'llms.txt', 'SKILL_ROUTING.md'} | OUTPUTS
 CATALOG = {'reviewed-packages.json', 'upstream-sources.json', 'upstream-lock.json',
-           'skills.json', 'skills.csv', 'license-manifest.json', 'CATALOG.md'}
+           'skills.json', 'skills.csv', 'license-manifest.json', 'CATALOG.md', 'discovery-notes.json'}
 DOCS = {'agents.md', 'routing.md', 'reference-notes.md', 'mcp.md', 'websites.md',
         'maintenance.md', 'project-fallback.md'}
-TOOLS = {'library.py', 'upstream.py', 'validate_release.py'}
-TESTS = {'test_library.py', 'test_upstream.py', 'test_validation.py'}
+TOOLS = {'library.py', 'upstream.py', 'validate_release.py', 'discovery.py'}
+TESTS = {'test_library.py', 'test_upstream.py', 'test_validation.py', 'test_discovery.py'}
 STATUSES = {'active', 'reference-only', 'conditional', 'staged', 'rejected'}
 VERSION = re.compile(r'[0-9]+\.[0-9]+\.[0-9]+')
 SENSITIVE = {
@@ -171,6 +172,7 @@ def catalog_outputs(root):
         'catalog/license-manifest.json': render_json({'version': version, 'packages': licensing}),
         'catalog/CATALOG.md': '\n'.join(catalog_lines) + '\n',
         'THIRD_PARTY_NOTICES.md': '\n'.join(notices),
+        **build_discovery(root, index, packages),
     }
 
 
@@ -217,7 +219,7 @@ def verify_files(root):
         found = disclosure_signals(name, path.read_bytes())
         if found:
             raise ValueError(f'{name}: {", ".join(found)}')
-        if path.suffix.lower() == '.md':
+        if path.suffix.lower() == '.md' or name == 'llms.txt':
             strings = path.read_text(encoding='utf-8')
             for target in re.findall(r'\]\(([^)\n]+)\)', strings):
                 link = target.strip('<>')

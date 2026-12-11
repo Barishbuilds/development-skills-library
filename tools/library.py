@@ -293,11 +293,12 @@ def main():
     try:
         packages = package_registry()
         if args.command == 'list':
-            index = read_json(ROOT / 'catalog/skills.json')['entries']
-            for row in index:
-                labels = ' '.join((row['name'], row.get('repository', ''), ' '.join(row.get('tags', []))))
-                if args.query.casefold() in labels.casefold() and (not args.status or args.status == row['status']):
-                    print(f"{row['status']:14} {row['name']:35} {row.get('url', row.get('entry', ''))}")
+            from discovery import search_discovery
+            index = read_json(ROOT / 'SKILLS_MANIFEST.json')['skills']
+            for row in search_discovery(index, args.query, args.status):
+                state = row['installation']['status']
+                instruction = row['instruction']
+                print(f"{state:14} {row['name']:35} {instruction['url'] or instruction['path']}")
         elif args.command == 'groups':
             for group, names in GROUPS.items():
                 print(f'{group}: {", ".join(names)}')
