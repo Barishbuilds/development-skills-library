@@ -1,0 +1,2497 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "name": "unslop",
+      "repository": "heydamir/unslop",
+      "source_path": "skills/unslop/SKILL.md",
+      "source_commit": "3e8d27c9469ea62fd28fff3a03a9c76f47e3d174",
+      "url": "https://github.com/heydamir/unslop/blob/3e8d27c9469ea62fd28fff3a03a9c76f47e3d174/skills/unslop/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "better-interface",
+      "repository": "jakubkrehel/skills",
+      "source_path": "skills/better-interface/SKILL.md",
+      "source_commit": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+      "url": "https://github.com/jakubkrehel/skills/blob/db4bc36c5ad3689c880b638a9d97aefee2ce25d4/skills/better-interface/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "better-layout",
+      "repository": "jakubkrehel/skills",
+      "source_path": "skills/better-layout/SKILL.md",
+      "source_commit": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+      "url": "https://github.com/jakubkrehel/skills/blob/db4bc36c5ad3689c880b638a9d97aefee2ce25d4/skills/better-layout/SKILL.md",
+      "status": "active",
+      "package": "better-layout"
+    },
+    {
+      "name": "better-typography",
+      "repository": "jakubkrehel/skills",
+      "source_path": "skills/better-typography/SKILL.md",
+      "source_commit": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+      "url": "https://github.com/jakubkrehel/skills/blob/db4bc36c5ad3689c880b638a9d97aefee2ce25d4/skills/better-typography/SKILL.md",
+      "status": "active",
+      "package": "better-typography"
+    },
+    {
+      "name": "better-colors",
+      "repository": "jakubkrehel/skills",
+      "source_path": "skills/better-colors/SKILL.md",
+      "source_commit": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+      "url": "https://github.com/jakubkrehel/skills/blob/db4bc36c5ad3689c880b638a9d97aefee2ce25d4/skills/better-colors/SKILL.md",
+      "status": "active",
+      "package": "better-colors"
+    },
+    {
+      "name": "better-accessibility",
+      "repository": "jakubkrehel/skills",
+      "source_path": "skills/better-accessibility/SKILL.md",
+      "source_commit": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+      "url": "https://github.com/jakubkrehel/skills/blob/db4bc36c5ad3689c880b638a9d97aefee2ce25d4/skills/better-accessibility/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "better-writing",
+      "repository": "jakubkrehel/skills",
+      "source_path": "skills/better-writing/SKILL.md",
+      "source_commit": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+      "url": "https://github.com/jakubkrehel/skills/blob/db4bc36c5ad3689c880b638a9d97aefee2ce25d4/skills/better-writing/SKILL.md",
+      "status": "active",
+      "package": "better-writing"
+    },
+    {
+      "name": "better-ui",
+      "repository": "jakubkrehel/skills",
+      "source_path": "skills/better-ui/SKILL.md",
+      "source_commit": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+      "url": "https://github.com/jakubkrehel/skills/blob/db4bc36c5ad3689c880b638a9d97aefee2ce25d4/skills/better-ui/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "better-motion",
+      "repository": "jakubkrehel/skills",
+      "source_path": "skills/better-motion/SKILL.md",
+      "source_commit": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+      "url": "https://github.com/jakubkrehel/skills/blob/db4bc36c5ad3689c880b638a9d97aefee2ce25d4/skills/better-motion/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "interface-review",
+      "repository": "jakubkrehel/skills",
+      "source_path": "skills/interface-review/SKILL.md",
+      "source_commit": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+      "url": "https://github.com/jakubkrehel/skills/blob/db4bc36c5ad3689c880b638a9d97aefee2ce25d4/skills/interface-review/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "viewport-audit",
+      "repository": "jakubkrehel/skills",
+      "source_path": "skills/viewport-audit/SKILL.md",
+      "source_commit": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+      "url": "https://github.com/jakubkrehel/skills/blob/db4bc36c5ad3689c880b638a9d97aefee2ce25d4/skills/viewport-audit/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "search",
+      "repository": "mobbin/skills",
+      "source_path": "skills/search/SKILL.md",
+      "source_commit": "29833bd81a9d40dc35b95f5a591b4561787f040a",
+      "url": "https://github.com/mobbin/skills/blob/29833bd81a9d40dc35b95f5a591b4561787f040a/skills/search/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "best-practices",
+      "repository": "mobbin/skills",
+      "source_path": "skills/best-practices/SKILL.md",
+      "source_commit": "29833bd81a9d40dc35b95f5a591b4561787f040a",
+      "url": "https://github.com/mobbin/skills/blob/29833bd81a9d40dc35b95f5a591b4561787f040a/skills/best-practices/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "redesign-screen",
+      "repository": "mobbin/skills",
+      "source_path": "skills/redesign-screen/SKILL.md",
+      "source_commit": "29833bd81a9d40dc35b95f5a591b4561787f040a",
+      "url": "https://github.com/mobbin/skills/blob/29833bd81a9d40dc35b95f5a591b4561787f040a/skills/redesign-screen/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "plain-writing",
+      "repository": "mobbin/skills",
+      "source_path": "skills/plain-writing/SKILL.md",
+      "source_commit": "29833bd81a9d40dc35b95f5a591b4561787f040a",
+      "url": "https://github.com/mobbin/skills/blob/29833bd81a9d40dc35b95f5a591b4561787f040a/skills/plain-writing/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "firebase-basics",
+      "repository": "firebase/agent-skills",
+      "source_path": "skills/firebase-basics/SKILL.md",
+      "source_commit": "0127caacd0ccb64873d7fa3b7736cc1642036920",
+      "url": "https://github.com/firebase/agent-skills/blob/0127caacd0ccb64873d7fa3b7736cc1642036920/skills/firebase-basics/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "firebase-auth-basics",
+      "repository": "firebase/agent-skills",
+      "source_path": "skills/firebase-auth-basics/SKILL.md",
+      "source_commit": "0127caacd0ccb64873d7fa3b7736cc1642036920",
+      "url": "https://github.com/firebase/agent-skills/blob/0127caacd0ccb64873d7fa3b7736cc1642036920/skills/firebase-auth-basics/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "firebase-firestore",
+      "repository": "firebase/agent-skills",
+      "source_path": "skills/firebase-firestore/SKILL.md",
+      "source_commit": "0127caacd0ccb64873d7fa3b7736cc1642036920",
+      "url": "https://github.com/firebase/agent-skills/blob/0127caacd0ccb64873d7fa3b7736cc1642036920/skills/firebase-firestore/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "firestore-rules-creation",
+      "repository": "firebase/agent-skills",
+      "source_path": "skills/firestore-rules-creation/SKILL.md",
+      "source_commit": "0127caacd0ccb64873d7fa3b7736cc1642036920",
+      "url": "https://github.com/firebase/agent-skills/blob/0127caacd0ccb64873d7fa3b7736cc1642036920/skills/firestore-rules-creation/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "firebase-security-rules-auditor",
+      "repository": "firebase/agent-skills",
+      "source_path": "skills/firebase-security-rules-auditor/SKILL.md",
+      "source_commit": "0127caacd0ccb64873d7fa3b7736cc1642036920",
+      "url": "https://github.com/firebase/agent-skills/blob/0127caacd0ccb64873d7fa3b7736cc1642036920/skills/firebase-security-rules-auditor/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "firebase-crashlytics",
+      "repository": "firebase/agent-skills",
+      "source_path": "skills/firebase-crashlytics/SKILL.md",
+      "source_commit": "0127caacd0ccb64873d7fa3b7736cc1642036920",
+      "url": "https://github.com/firebase/agent-skills/blob/0127caacd0ccb64873d7fa3b7736cc1642036920/skills/firebase-crashlytics/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "firebase-analytics",
+      "repository": "firebase/agent-skills",
+      "source_path": "skills/firebase-analytics/SKILL.md",
+      "source_commit": "0127caacd0ccb64873d7fa3b7736cc1642036920",
+      "url": "https://github.com/firebase/agent-skills/blob/0127caacd0ccb64873d7fa3b7736cc1642036920/skills/firebase-analytics/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "firebase-remote-config-basics",
+      "repository": "firebase/agent-skills",
+      "source_path": "skills/firebase-remote-config-basics/SKILL.md",
+      "source_commit": "0127caacd0ccb64873d7fa3b7736cc1642036920",
+      "url": "https://github.com/firebase/agent-skills/blob/0127caacd0ccb64873d7fa3b7736cc1642036920/skills/firebase-remote-config-basics/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "differential-review",
+      "repository": "trailofbits/skills",
+      "source_path": "plugins/differential-review/skills/differential-review/SKILL.md",
+      "source_commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "url": "https://github.com/trailofbits/skills/blob/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/differential-review/skills/differential-review/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "audit-context-building",
+      "repository": "trailofbits/skills",
+      "source_path": "plugins/audit-context-building/skills/audit-context-building/SKILL.md",
+      "source_commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "url": "https://github.com/trailofbits/skills/blob/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/audit-context-building/skills/audit-context-building/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "supply-chain-risk-auditor",
+      "repository": "trailofbits/skills",
+      "source_path": "plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor/SKILL.md",
+      "source_commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "url": "https://github.com/trailofbits/skills/blob/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "agentic-actions-auditor",
+      "repository": "trailofbits/skills",
+      "source_path": "plugins/agentic-actions-auditor/skills/agentic-actions-auditor/SKILL.md",
+      "source_commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "url": "https://github.com/trailofbits/skills/blob/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/agentic-actions-auditor/skills/agentic-actions-auditor/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "variant-analysis",
+      "repository": "trailofbits/skills",
+      "source_path": "plugins/variant-analysis/skills/variant-analysis/SKILL.md",
+      "source_commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "url": "https://github.com/trailofbits/skills/blob/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/variant-analysis/skills/variant-analysis/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "api-design-principles",
+      "repository": "wshobson/agents",
+      "source_path": "plugins/backend-development/skills/api-design-principles/SKILL.md",
+      "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+      "url": "https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/backend-development/skills/api-design-principles/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "error-handling-patterns",
+      "repository": "wshobson/agents",
+      "source_path": "plugins/developer-essentials/skills/error-handling-patterns/SKILL.md",
+      "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+      "url": "https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/developer-essentials/skills/error-handling-patterns/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "auth-implementation-patterns",
+      "repository": "wshobson/agents",
+      "source_path": "plugins/developer-essentials/skills/auth-implementation-patterns/SKILL.md",
+      "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+      "url": "https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/developer-essentials/skills/auth-implementation-patterns/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "debugging-strategies",
+      "repository": "wshobson/agents",
+      "source_path": "plugins/developer-essentials/skills/debugging-strategies/SKILL.md",
+      "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+      "url": "https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/developer-essentials/skills/debugging-strategies/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "code-review-excellence",
+      "repository": "wshobson/agents",
+      "source_path": "plugins/developer-essentials/skills/code-review-excellence/SKILL.md",
+      "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+      "url": "https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/developer-essentials/skills/code-review-excellence/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "connectivity-triage",
+      "repository": "wshobson/agents",
+      "source_path": "plugins/incident-response/skills/connectivity-triage/SKILL.md",
+      "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+      "url": "https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/incident-response/skills/connectivity-triage/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "distributed-tracing",
+      "repository": "wshobson/agents",
+      "source_path": "plugins/observability-monitoring/skills/distributed-tracing/SKILL.md",
+      "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+      "url": "https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/observability-monitoring/skills/distributed-tracing/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "stride-analysis-patterns",
+      "repository": "wshobson/agents",
+      "source_path": "plugins/security-scanning/skills/stride-analysis-patterns/SKILL.md",
+      "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+      "url": "https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/security-scanning/skills/stride-analysis-patterns/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "ui-design",
+      "repository": "mblode/agent-skills",
+      "source_path": "skills/ui-design/SKILL.md",
+      "source_commit": "6e591042c56b80dab013822d4d17f4cb0d143dcc",
+      "url": "https://github.com/mblode/agent-skills/blob/6e591042c56b80dab013822d4d17f4cb0d143dcc/skills/ui-design/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "typography-audit",
+      "repository": "mblode/agent-skills",
+      "source_path": "skills/typography-audit/SKILL.md",
+      "source_commit": "6e591042c56b80dab013822d4d17f4cb0d143dcc",
+      "url": "https://github.com/mblode/agent-skills/blob/6e591042c56b80dab013822d4d17f4cb0d143dcc/skills/typography-audit/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "ui-animation",
+      "repository": "mblode/agent-skills",
+      "source_path": "skills/ui-animation/SKILL.md",
+      "source_commit": "6e591042c56b80dab013822d4d17f4cb0d143dcc",
+      "url": "https://github.com/mblode/agent-skills/blob/6e591042c56b80dab013822d4d17f4cb0d143dcc/skills/ui-animation/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "ui-verification",
+      "repository": "mblode/agent-skills",
+      "source_path": "skills/ui-verification/SKILL.md",
+      "source_commit": "6e591042c56b80dab013822d4d17f4cb0d143dcc",
+      "url": "https://github.com/mblode/agent-skills/blob/6e591042c56b80dab013822d4d17f4cb0d143dcc/skills/ui-verification/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "app-verification",
+      "repository": "mblode/agent-skills",
+      "source_path": "skills/app-verification/SKILL.md",
+      "source_commit": "6e591042c56b80dab013822d4d17f4cb0d143dcc",
+      "url": "https://github.com/mblode/agent-skills/blob/6e591042c56b80dab013822d4d17f4cb0d143dcc/skills/app-verification/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "test-audit",
+      "repository": "mblode/agent-skills",
+      "source_path": "skills/test-audit/SKILL.md",
+      "source_commit": "6e591042c56b80dab013822d4d17f4cb0d143dcc",
+      "url": "https://github.com/mblode/agent-skills/blob/6e591042c56b80dab013822d4d17f4cb0d143dcc/skills/test-audit/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "antislop",
+      "repository": "muris11/anti-ai-slop",
+      "source_path": "skills/antislop/SKILL.md",
+      "source_commit": "5768372bf3272c7d59c354cec3a16f5c39d036bc",
+      "url": "https://github.com/muris11/anti-ai-slop/blob/5768372bf3272c7d59c354cec3a16f5c39d036bc/skills/antislop/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "antislop-layoutmobile",
+      "repository": "muris11/anti-ai-slop",
+      "source_path": "skills/antislop-layoutmobile/SKILL.md",
+      "source_commit": "5768372bf3272c7d59c354cec3a16f5c39d036bc",
+      "url": "https://github.com/muris11/anti-ai-slop/blob/5768372bf3272c7d59c354cec3a16f5c39d036bc/skills/antislop-layoutmobile/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "antislop-designsystem",
+      "repository": "muris11/anti-ai-slop",
+      "source_path": "skills/antislop-designsystem/SKILL.md",
+      "source_commit": "5768372bf3272c7d59c354cec3a16f5c39d036bc",
+      "url": "https://github.com/muris11/anti-ai-slop/blob/5768372bf3272c7d59c354cec3a16f5c39d036bc/skills/antislop-designsystem/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "antislop-mobile",
+      "repository": "muris11/anti-ai-slop",
+      "source_path": "skills/antislop-mobile/SKILL.md",
+      "source_commit": "5768372bf3272c7d59c354cec3a16f5c39d036bc",
+      "url": "https://github.com/muris11/anti-ai-slop/blob/5768372bf3272c7d59c354cec3a16f5c39d036bc/skills/antislop-mobile/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "wensity-layout",
+      "repository": "wensity/skills",
+      "source_path": "skills/wensity-layout/SKILL.md",
+      "source_commit": "ec90193fb5d7aeb84288a2c552ddd64388dcff58",
+      "url": "https://github.com/wensity/skills/blob/ec90193fb5d7aeb84288a2c552ddd64388dcff58/skills/wensity-layout/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "wensity-typography",
+      "repository": "wensity/skills",
+      "source_path": "skills/wensity-typography/SKILL.md",
+      "source_commit": "ec90193fb5d7aeb84288a2c552ddd64388dcff58",
+      "url": "https://github.com/wensity/skills/blob/ec90193fb5d7aeb84288a2c552ddd64388dcff58/skills/wensity-typography/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "wensity-ui-copy",
+      "repository": "wensity/skills",
+      "source_path": "skills/wensity-ui-copy/SKILL.md",
+      "source_commit": "ec90193fb5d7aeb84288a2c552ddd64388dcff58",
+      "url": "https://github.com/wensity/skills/blob/ec90193fb5d7aeb84288a2c552ddd64388dcff58/skills/wensity-ui-copy/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "hallmark",
+      "repository": "nutlope/hallmark",
+      "source_path": "skills/hallmark/SKILL.md",
+      "source_commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "url": "https://github.com/nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "api-gateway-backend-security-and-rate-limiting",
+      "repository": "google/skills",
+      "source_path": "skills/cloud/api-gateway-backend-security-and-rate-limiting/SKILL.md",
+      "source_commit": "16ffb6b07b9941babac682eb7496fb56832066b8",
+      "url": "https://github.com/google/skills/blob/16ffb6b07b9941babac682eb7496fb56832066b8/skills/cloud/api-gateway-backend-security-and-rate-limiting/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "api-gateway-troubleshooting",
+      "repository": "google/skills",
+      "source_path": "skills/cloud/api-gateway-troubleshooting/SKILL.md",
+      "source_commit": "16ffb6b07b9941babac682eb7496fb56832066b8",
+      "url": "https://github.com/google/skills/blob/16ffb6b07b9941babac682eb7496fb56832066b8/skills/cloud/api-gateway-troubleshooting/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "cloud-logging-query-generation",
+      "repository": "google/skills",
+      "source_path": "skills/cloud/cloud-logging-query-generation/SKILL.md",
+      "source_commit": "16ffb6b07b9941babac682eb7496fb56832066b8",
+      "url": "https://github.com/google/skills/blob/16ffb6b07b9941babac682eb7496fb56832066b8/skills/cloud/cloud-logging-query-generation/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "cloud-run-basics",
+      "repository": "google/skills",
+      "source_path": "skills/cloud/cloud-run-basics/SKILL.md",
+      "source_commit": "16ffb6b07b9941babac682eb7496fb56832066b8",
+      "url": "https://github.com/google/skills/blob/16ffb6b07b9941babac682eb7496fb56832066b8/skills/cloud/cloud-run-basics/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "iam-helper-for-troubleshooting",
+      "repository": "google/skills",
+      "source_path": "skills/cloud/iam-helper-for-troubleshooting/SKILL.md",
+      "source_commit": "16ffb6b07b9941babac682eb7496fb56832066b8",
+      "url": "https://github.com/google/skills/blob/16ffb6b07b9941babac682eb7496fb56832066b8/skills/cloud/iam-helper-for-troubleshooting/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "academy-guide",
+      "repository": "anthropics/skills",
+      "source_path": "skills/academy-guide/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/academy-guide/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "algorithmic-art",
+      "repository": "anthropics/skills",
+      "source_path": "skills/algorithmic-art/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/algorithmic-art/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "brand-guidelines",
+      "repository": "anthropics/skills",
+      "source_path": "skills/brand-guidelines/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/brand-guidelines/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "canvas-design",
+      "repository": "anthropics/skills",
+      "source_path": "skills/canvas-design/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/canvas-design/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "claude-api",
+      "repository": "anthropics/skills",
+      "source_path": "skills/claude-api/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/claude-api/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "discernment-nudge",
+      "repository": "anthropics/skills",
+      "source_path": "skills/discernment-nudge/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/discernment-nudge/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "doc-coauthoring",
+      "repository": "anthropics/skills",
+      "source_path": "skills/doc-coauthoring/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/doc-coauthoring/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "docx",
+      "repository": "anthropics/skills",
+      "source_path": "skills/docx/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/docx/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "frontend-design",
+      "repository": "anthropics/skills",
+      "source_path": "skills/frontend-design/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/frontend-design/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "internal-comms",
+      "repository": "anthropics/skills",
+      "source_path": "skills/internal-comms/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/internal-comms/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "mcp-builder",
+      "repository": "anthropics/skills",
+      "source_path": "skills/mcp-builder/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/mcp-builder/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "pdf",
+      "repository": "anthropics/skills",
+      "source_path": "skills/pdf/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/pdf/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "pptx",
+      "repository": "anthropics/skills",
+      "source_path": "skills/pptx/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/pptx/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "skill-creator",
+      "repository": "anthropics/skills",
+      "source_path": "skills/skill-creator/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/skill-creator/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "slack-gif-creator",
+      "repository": "anthropics/skills",
+      "source_path": "skills/slack-gif-creator/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/slack-gif-creator/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "theme-factory",
+      "repository": "anthropics/skills",
+      "source_path": "skills/theme-factory/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/theme-factory/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "web-artifacts-builder",
+      "repository": "anthropics/skills",
+      "source_path": "skills/web-artifacts-builder/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/web-artifacts-builder/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "webapp-testing",
+      "repository": "anthropics/skills",
+      "source_path": "skills/webapp-testing/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/webapp-testing/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "xlsx",
+      "repository": "anthropics/skills",
+      "source_path": "skills/xlsx/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/xlsx/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "template",
+      "repository": "anthropics/skills",
+      "source_path": "template/SKILL.md",
+      "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/template/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "1",
+      "repository": "blixvip/skills",
+      "source_path": "1/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/1/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "2",
+      "repository": "blixvip/skills",
+      "source_path": "2/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/2/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "3",
+      "repository": "blixvip/skills",
+      "source_path": "3/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/3/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "4",
+      "repository": "blixvip/skills",
+      "source_path": "4/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/4/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "5",
+      "repository": "blixvip/skills",
+      "source_path": "5/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/5/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "ae-extendscript",
+      "repository": "blixvip/skills",
+      "source_path": "ae-extendscript/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/ae-extendscript/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "asap",
+      "repository": "blixvip/skills",
+      "source_path": "asap/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/asap/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "backbefore",
+      "repository": "blixvip/skills",
+      "source_path": "backbefore/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/backbefore/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "components",
+      "repository": "blixvip/skills",
+      "source_path": "components/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/components/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "github",
+      "repository": "blixvip/skills",
+      "source_path": "github/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/github/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "huh",
+      "repository": "blixvip/skills",
+      "source_path": "huh/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/huh/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "instant",
+      "repository": "blixvip/skills",
+      "source_path": "instant/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/instant/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "motion-animate",
+      "repository": "blixvip/skills",
+      "source_path": "motion-animate/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/motion-animate/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "motion-assets",
+      "repository": "blixvip/skills",
+      "source_path": "motion-assets/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/motion-assets/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "motion-design",
+      "repository": "blixvip/skills",
+      "source_path": "motion-design/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/motion-design/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "motion-pipeline",
+      "repository": "blixvip/skills",
+      "source_path": "motion-pipeline/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/motion-pipeline/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "motion-plan",
+      "repository": "blixvip/skills",
+      "source_path": "motion-plan/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/motion-plan/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "quick-context",
+      "repository": "blixvip/skills",
+      "source_path": "quick-context/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/quick-context/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "shader-ui",
+      "repository": "blixvip/skills",
+      "source_path": "shader-ui/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/shader-ui/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "thumbnail",
+      "repository": "blixvip/skills",
+      "source_path": "thumbnail/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/thumbnail/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "ui-intergrity",
+      "repository": "blixvip/skills",
+      "source_path": "ui-intergrity/SKILL.md",
+      "source_commit": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "url": "https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/ui-intergrity/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "android-emulator",
+      "repository": "ChunkyTofuStudios/flutter-skills",
+      "source_path": "skills/android-emulator/SKILL.md",
+      "source_commit": "5db2b8ca817b0163deac5c5a09adda80dc62652c",
+      "url": "https://github.com/ChunkyTofuStudios/flutter-skills/blob/5db2b8ca817b0163deac5c5a09adda80dc62652c/skills/android-emulator/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "design-polish",
+      "repository": "ChunkyTofuStudios/flutter-skills",
+      "source_path": "skills/design-polish/SKILL.md",
+      "source_commit": "5db2b8ca817b0163deac5c5a09adda80dc62652c",
+      "url": "https://github.com/ChunkyTofuStudios/flutter-skills/blob/5db2b8ca817b0163deac5c5a09adda80dc62652c/skills/design-polish/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "preview-widget",
+      "repository": "ChunkyTofuStudios/flutter-skills",
+      "source_path": "skills/preview-widget/SKILL.md",
+      "source_commit": "5db2b8ca817b0163deac5c5a09adda80dc62652c",
+      "url": "https://github.com/ChunkyTofuStudios/flutter-skills/blob/5db2b8ca817b0163deac5c5a09adda80dc62652c/skills/preview-widget/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "symbolize-android-stacktrace",
+      "repository": "ChunkyTofuStudios/flutter-skills",
+      "source_path": "skills/symbolize-android-stacktrace/SKILL.md",
+      "source_commit": "5db2b8ca817b0163deac5c5a09adda80dc62652c",
+      "url": "https://github.com/ChunkyTofuStudios/flutter-skills/blob/5db2b8ca817b0163deac5c5a09adda80dc62652c/skills/symbolize-android-stacktrace/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "design-philosophy",
+      "repository": "connerkward/ckw-design-skill",
+      "source_path": "design-philosophy/SKILL.md",
+      "source_commit": "c8de7c8e9279648a2cbeb4021508b874e88d41f1",
+      "url": "https://github.com/connerkward/ckw-design-skill/blob/c8de7c8e9279648a2cbeb4021508b874e88d41f1/design-philosophy/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "design-system",
+      "repository": "connerkward/ckw-design-skill",
+      "source_path": "design-system/SKILL.md",
+      "source_commit": "c8de7c8e9279648a2cbeb4021508b874e88d41f1",
+      "url": "https://github.com/connerkward/ckw-design-skill/blob/c8de7c8e9279648a2cbeb4021508b874e88d41f1/design-system/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "design-thinking",
+      "repository": "connerkward/ckw-design-skill",
+      "source_path": "design-thinking/SKILL.md",
+      "source_commit": "c8de7c8e9279648a2cbeb4021508b874e88d41f1",
+      "url": "https://github.com/connerkward/ckw-design-skill/blob/c8de7c8e9279648a2cbeb4021508b874e88d41f1/design-thinking/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "design-spatial",
+      "repository": "connerkward/ckw-design-skill",
+      "source_path": "deterministic-design/design-spatial/SKILL.md",
+      "source_commit": "c8de7c8e9279648a2cbeb4021508b874e88d41f1",
+      "url": "https://github.com/connerkward/ckw-design-skill/blob/c8de7c8e9279648a2cbeb4021508b874e88d41f1/deterministic-design/design-spatial/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "design-ux",
+      "repository": "connerkward/ckw-design-skill",
+      "source_path": "deterministic-design/design-ux/SKILL.md",
+      "source_commit": "c8de7c8e9279648a2cbeb4021508b874e88d41f1",
+      "url": "https://github.com/connerkward/ckw-design-skill/blob/c8de7c8e9279648a2cbeb4021508b874e88d41f1/deterministic-design/design-ux/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "deterministic-design",
+      "repository": "connerkward/ckw-design-skill",
+      "source_path": "deterministic-design/SKILL.md",
+      "source_commit": "c8de7c8e9279648a2cbeb4021508b874e88d41f1",
+      "url": "https://github.com/connerkward/ckw-design-skill/blob/c8de7c8e9279648a2cbeb4021508b874e88d41f1/deterministic-design/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "ckw-design-skill",
+      "repository": "connerkward/ckw-design-skill",
+      "source_path": "SKILL.md",
+      "source_commit": "c8de7c8e9279648a2cbeb4021508b874e88d41f1",
+      "url": "https://github.com/connerkward/ckw-design-skill/blob/c8de7c8e9279648a2cbeb4021508b874e88d41f1/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "design-spatial",
+      "repository": "connerkward/deterministic-design-skill",
+      "source_path": "design-spatial/SKILL.md",
+      "source_commit": "88658fe9cf9bcc3d66ac4778f263fb677ec6ec43",
+      "url": "https://github.com/connerkward/deterministic-design-skill/blob/88658fe9cf9bcc3d66ac4778f263fb677ec6ec43/design-spatial/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "design-ux",
+      "repository": "connerkward/deterministic-design-skill",
+      "source_path": "design-ux/SKILL.md",
+      "source_commit": "88658fe9cf9bcc3d66ac4778f263fb677ec6ec43",
+      "url": "https://github.com/connerkward/deterministic-design-skill/blob/88658fe9cf9bcc3d66ac4778f263fb677ec6ec43/design-ux/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "deterministic-design-skill",
+      "repository": "connerkward/deterministic-design-skill",
+      "source_path": "SKILL.md",
+      "source_commit": "88658fe9cf9bcc3d66ac4778f263fb677ec6ec43",
+      "url": "https://github.com/connerkward/deterministic-design-skill/blob/88658fe9cf9bcc3d66ac4778f263fb677ec6ec43/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "accessibility-audit",
+      "repository": "cuellarfr/design-skills",
+      "source_path": "skills/accessibility-audit/SKILL.md",
+      "source_commit": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5",
+      "url": "https://github.com/cuellarfr/design-skills/blob/7e25e66e87f64f9d3dea22198f9e29937e7c48f5/skills/accessibility-audit/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "design-critique",
+      "repository": "cuellarfr/design-skills",
+      "source_path": "skills/design-critique/SKILL.md",
+      "source_commit": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5",
+      "url": "https://github.com/cuellarfr/design-skills/blob/7e25e66e87f64f9d3dea22198f9e29937e7c48f5/skills/design-critique/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "design-elevation",
+      "repository": "cuellarfr/design-skills",
+      "source_path": "skills/design-elevation/SKILL.md",
+      "source_commit": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5",
+      "url": "https://github.com/cuellarfr/design-skills/blob/7e25e66e87f64f9d3dea22198f9e29937e7c48f5/skills/design-elevation/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "design-ops",
+      "repository": "cuellarfr/design-skills",
+      "source_path": "skills/design-ops/SKILL.md",
+      "source_commit": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5",
+      "url": "https://github.com/cuellarfr/design-skills/blob/7e25e66e87f64f9d3dea22198f9e29937e7c48f5/skills/design-ops/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "design-systems",
+      "repository": "cuellarfr/design-skills",
+      "source_path": "skills/design-systems/SKILL.md",
+      "source_commit": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5",
+      "url": "https://github.com/cuellarfr/design-skills/blob/7e25e66e87f64f9d3dea22198f9e29937e7c48f5/skills/design-systems/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "interaction-design",
+      "repository": "cuellarfr/design-skills",
+      "source_path": "skills/interaction-design/SKILL.md",
+      "source_commit": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5",
+      "url": "https://github.com/cuellarfr/design-skills/blob/7e25e66e87f64f9d3dea22198f9e29937e7c48f5/skills/interaction-design/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "journey-mapping",
+      "repository": "cuellarfr/design-skills",
+      "source_path": "skills/journey-mapping/SKILL.md",
+      "source_commit": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5",
+      "url": "https://github.com/cuellarfr/design-skills/blob/7e25e66e87f64f9d3dea22198f9e29937e7c48f5/skills/journey-mapping/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "ux-research",
+      "repository": "cuellarfr/design-skills",
+      "source_path": "skills/ux-research/SKILL.md",
+      "source_commit": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5",
+      "url": "https://github.com/cuellarfr/design-skills/blob/7e25e66e87f64f9d3dea22198f9e29937e7c48f5/skills/ux-research/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "ux-strategy",
+      "repository": "cuellarfr/design-skills",
+      "source_path": "skills/ux-strategy/SKILL.md",
+      "source_commit": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5",
+      "url": "https://github.com/cuellarfr/design-skills/blob/7e25e66e87f64f9d3dea22198f9e29937e7c48f5/skills/ux-strategy/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "ux-writing",
+      "repository": "cuellarfr/design-skills",
+      "source_path": "skills/ux-writing/SKILL.md",
+      "source_commit": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5",
+      "url": "https://github.com/cuellarfr/design-skills/blob/7e25e66e87f64f9d3dea22198f9e29937e7c48f5/skills/ux-writing/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "figma-to-flutter",
+      "repository": "edicardenas/figma-to-flutter-skill",
+      "source_path": "figma-to-flutter/SKILL.md",
+      "source_commit": "d28c04dcde1f68fbe09125e817259158c881e629",
+      "url": "https://github.com/edicardenas/figma-to-flutter-skill/blob/d28c04dcde1f68fbe09125e817259158c881e629/figma-to-flutter/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "animate-expo",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/animate-expo/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/animate-expo/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "animate",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/animate/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/animate/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "animation-performance",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/animation-performance/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/animation-performance/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "animation-vocabulary",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/animation-vocabulary/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/animation-vocabulary/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "apple-design",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/apple-design/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/apple-design/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "ask-sonner",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/ask-sonner/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/ask-sonner/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "break-ui",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/break-ui/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/break-ui/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "emil-design-eng",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/emil-design-eng/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/emil-design-eng/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "find-animation-opportunities",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/find-animation-opportunities/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/find-animation-opportunities/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "improve-animations",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/improve-animations/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/improve-animations/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "mobile-native",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/mobile-native/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/mobile-native/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "pick-ui-library",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/pick-ui-library/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/pick-ui-library/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "prototype",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/prototype/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/prototype/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "remove-animations",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/remove-animations/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/remove-animations/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "review-animations",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/review-animations/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/review-animations/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "write-swift",
+      "repository": "emilkowalski/skills",
+      "source_path": "skills/write-swift/SKILL.md",
+      "source_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/write-swift/SKILL.md",
+      "status": "rejected"
+    },
+    {
+      "name": "api-review",
+      "repository": "flutter/agent-plugins",
+      "source_path": ".agents/agents/reidbaker-agent/skills/api-review/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/.agents/agents/reidbaker-agent/skills/api-review/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "code-documentation",
+      "repository": "flutter/agent-plugins",
+      "source_path": ".agents/agents/reidbaker-agent/skills/code-documentation/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/.agents/agents/reidbaker-agent/skills/code-documentation/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "code-review",
+      "repository": "flutter/agent-plugins",
+      "source_path": ".agents/agents/reidbaker-agent/skills/code-review/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/.agents/agents/reidbaker-agent/skills/code-review/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "grill-with-docs",
+      "repository": "flutter/agent-plugins",
+      "source_path": ".agents/agents/reidbaker-agent/skills/grill-with-docs/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/.agents/agents/reidbaker-agent/skills/grill-with-docs/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "natural-writing",
+      "repository": "flutter/agent-plugins",
+      "source_path": ".agents/agents/reidbaker-agent/skills/natural-writing/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/.agents/agents/reidbaker-agent/skills/natural-writing/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "unix-cli-best-practices",
+      "repository": "flutter/agent-plugins",
+      "source_path": ".agents/agents/reidbaker-agent/skills/unix-cli-best-practices/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/.agents/agents/reidbaker-agent/skills/unix-cli-best-practices/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "dart-add-unit-test",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/dart-add-unit-test/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-add-unit-test/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "dart-build-cli-app",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/dart-build-cli-app/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-build-cli-app/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "dart-collect-coverage",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/dart-collect-coverage/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-collect-coverage/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "dart-fix-runtime-errors",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/dart-fix-runtime-errors/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-fix-runtime-errors/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "dart-generate-test-mocks",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/dart-generate-test-mocks/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-generate-test-mocks/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "dart-migrate-to-checks-package",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/dart-migrate-to-checks-package/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-migrate-to-checks-package/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "dart-resolve-package-conflicts",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/dart-resolve-package-conflicts/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-resolve-package-conflicts/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "dart-run-static-analysis",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/dart-run-static-analysis/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-run-static-analysis/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "dart-setup-ffi-assets",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/dart-setup-ffi-assets/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-setup-ffi-assets/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "dart-use-doc-examples",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/dart-use-doc-examples/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-use-doc-examples/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "dart-use-ffigen",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/dart-use-ffigen/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-use-ffigen/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "dart-use-path-package",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/dart-use-path-package/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-use-path-package/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "dart-use-pattern-matching",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/dart-use-pattern-matching/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-use-pattern-matching/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "dart-use-primary-constructors",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/dart-use-primary-constructors/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-use-primary-constructors/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "dart-write-documentation",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/dart-write-documentation/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-write-documentation/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-add-integration-test",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/flutter-add-integration-test/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-add-integration-test/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "flutter-add-widget-preview",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/flutter-add-widget-preview/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-add-widget-preview/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-add-widget-test",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/flutter-add-widget-test/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-add-widget-test/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-apply-architecture-best-practices",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/flutter-apply-architecture-best-practices/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-apply-architecture-best-practices/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-build-responsive-layout",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/flutter-build-responsive-layout/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-build-responsive-layout/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-fix-layout-issues",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/flutter-fix-layout-issues/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-fix-layout-issues/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-implement-json-serialization",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/flutter-implement-json-serialization/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-implement-json-serialization/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-setup-declarative-routing",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/flutter-setup-declarative-routing/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-setup-declarative-routing/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "flutter-setup-localization",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/flutter-setup-localization/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-setup-localization/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "flutter-use-http-package",
+      "repository": "flutter/agent-plugins",
+      "source_path": "skills/flutter-use-http-package/SKILL.md",
+      "source_commit": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+      "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-use-http-package/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "react-components",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-build/skills/react-components/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-build/skills/react-components/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "953d8f86cb1d19517afc93350e376b56778ee73e"
+    },
+    {
+      "name": "react-native",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-build/skills/react-native/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-build/skills/react-native/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "953d8f86cb1d19517afc93350e376b56778ee73e"
+    },
+    {
+      "name": "react-vite-dashboard",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-build/skills/react-vite-dashboard/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-build/skills/react-vite-dashboard/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "953d8f86cb1d19517afc93350e376b56778ee73e"
+    },
+    {
+      "name": "remotion",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-build/skills/remotion/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-build/skills/remotion/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "953d8f86cb1d19517afc93350e376b56778ee73e"
+    },
+    {
+      "name": "shadcn-ui",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-build/skills/shadcn-ui/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-build/skills/shadcn-ui/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "953d8f86cb1d19517afc93350e376b56778ee73e"
+    },
+    {
+      "name": "code-to-design",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-design/skills/code-to-design/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-design/skills/code-to-design/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "953d8f86cb1d19517afc93350e376b56778ee73e"
+    },
+    {
+      "name": "extract-design-md",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-design/skills/extract-design-md/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-design/skills/extract-design-md/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "953d8f86cb1d19517afc93350e376b56778ee73e"
+    },
+    {
+      "name": "extract-static-html",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-design/skills/extract-static-html/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-design/skills/extract-static-html/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "953d8f86cb1d19517afc93350e376b56778ee73e"
+    },
+    {
+      "name": "generate-design",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-design/skills/generate-design/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-design/skills/generate-design/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "953d8f86cb1d19517afc93350e376b56778ee73e"
+    },
+    {
+      "name": "manage-design-system",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-design/skills/manage-design-system/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-design/skills/manage-design-system/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "953d8f86cb1d19517afc93350e376b56778ee73e"
+    },
+    {
+      "name": "upload-to-stitch",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-design/skills/upload-to-stitch/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-design/skills/upload-to-stitch/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "953d8f86cb1d19517afc93350e376b56778ee73e"
+    },
+    {
+      "name": "design-md",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-utilities/skills/design-md/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-utilities/skills/design-md/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "953d8f86cb1d19517afc93350e376b56778ee73e"
+    },
+    {
+      "name": "enhance-prompt",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "site-md",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-utilities/skills/site-md/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-utilities/skills/site-md/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "stitch-loop",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-utilities/skills/stitch-loop/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-utilities/skills/stitch-loop/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "953d8f86cb1d19517afc93350e376b56778ee73e"
+    },
+    {
+      "name": "taste-design",
+      "repository": "google-labs-code/stitch-skills",
+      "source_path": "plugins/stitch-utilities/skills/taste-design/SKILL.md",
+      "source_commit": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "url": "https://github.com/google-labs-code/stitch-skills/blob/39e9ba2941c68c8ec50c00543680137ff5bf2bea/plugins/stitch-utilities/skills/taste-design/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "design-taste",
+      "repository": "h3nryprod01/design-taste",
+      "source_path": "SKILL.md",
+      "source_commit": "3218793173ba67d88840296a45b0aec189d0a224",
+      "url": "https://github.com/h3nryprod01/design-taste/blob/3218793173ba67d88840296a45b0aec189d0a224/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "design-review",
+      "repository": "humbleteam/design-review",
+      "source_path": "SKILL.md",
+      "source_commit": "94be2263267f18852670afc09eba34c5ccf98307",
+      "url": "https://github.com/humbleteam/design-review/blob/94be2263267f18852670afc09eba34c5ccf98307/SKILL.md",
+      "status": "active",
+      "package": "design-review"
+    },
+    {
+      "name": "design-motion-principles",
+      "repository": "kylezantos/design-motion-principles",
+      "source_path": "skills/design-motion-principles/SKILL.md",
+      "source_commit": "4a9ca879f24a361f4dca4174fe2da0f67b5ddee3",
+      "url": "https://github.com/kylezantos/design-motion-principles/blob/4a9ca879f24a361f4dca4174fe2da0f67b5ddee3/skills/design-motion-principles/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "brandkit",
+      "repository": "Leonxlnx/imagegen-skills",
+      "source_path": "skills/brandkit/SKILL.md",
+      "source_commit": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "url": "https://github.com/Leonxlnx/imagegen-skills/blob/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e/skills/brandkit/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "image-to-code",
+      "repository": "Leonxlnx/imagegen-skills",
+      "source_path": "skills/image-to-code/SKILL.md",
+      "source_commit": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "url": "https://github.com/Leonxlnx/imagegen-skills/blob/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e/skills/image-to-code/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "imagegen-frontend-mobile",
+      "repository": "Leonxlnx/imagegen-skills",
+      "source_path": "skills/imagegen-frontend-mobile/SKILL.md",
+      "source_commit": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "url": "https://github.com/Leonxlnx/imagegen-skills/blob/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e/skills/imagegen-frontend-mobile/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "imagegen-frontend-web",
+      "repository": "Leonxlnx/imagegen-skills",
+      "source_path": "skills/imagegen-frontend-web/SKILL.md",
+      "source_commit": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "url": "https://github.com/Leonxlnx/imagegen-skills/blob/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e/skills/imagegen-frontend-web/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "taste-skill",
+      "repository": "Leonxlnx/taste-skill",
+      "source_path": "skills/taste-skill/SKILL.md",
+      "source_commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "url": "https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/skills/taste-skill/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "brutalist-skill",
+      "repository": "Leonxlnx/taste-skill-classics",
+      "source_path": "skills/brutalist-skill/SKILL.md",
+      "source_commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "url": "https://github.com/Leonxlnx/taste-skill-classics/blob/5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305/skills/brutalist-skill/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "gpt-tasteskill",
+      "repository": "Leonxlnx/taste-skill-classics",
+      "source_path": "skills/gpt-tasteskill/SKILL.md",
+      "source_commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "url": "https://github.com/Leonxlnx/taste-skill-classics/blob/5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305/skills/gpt-tasteskill/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "minimalist-skill",
+      "repository": "Leonxlnx/taste-skill-classics",
+      "source_path": "skills/minimalist-skill/SKILL.md",
+      "source_commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "url": "https://github.com/Leonxlnx/taste-skill-classics/blob/5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305/skills/minimalist-skill/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "soft-skill",
+      "repository": "Leonxlnx/taste-skill-classics",
+      "source_path": "skills/soft-skill/SKILL.md",
+      "source_commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "url": "https://github.com/Leonxlnx/taste-skill-classics/blob/5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305/skills/soft-skill/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "stitch-skill",
+      "repository": "Leonxlnx/taste-skill-classics",
+      "source_path": "skills/stitch-skill/SKILL.md",
+      "source_commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "url": "https://github.com/Leonxlnx/taste-skill-classics/blob/5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305/skills/stitch-skill/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "taste-skill-v1",
+      "repository": "Leonxlnx/taste-skill-classics",
+      "source_path": "skills/taste-skill-v1/SKILL.md",
+      "source_commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "url": "https://github.com/Leonxlnx/taste-skill-classics/blob/5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305/skills/taste-skill-v1/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "taste-skill-v2-experimental",
+      "repository": "Leonxlnx/taste-skill-classics",
+      "source_path": "skills/taste-skill-v2-experimental/SKILL.md",
+      "source_commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "url": "https://github.com/Leonxlnx/taste-skill-classics/blob/5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305/skills/taste-skill-v2-experimental/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "flutter-accessibility",
+      "repository": "musabekisakov-imj/flutter-design-engineer",
+      "source_path": "skills/flutter-accessibility/SKILL.md",
+      "source_commit": "9355c1ab90ed870250fb3ba979321456ff7addda",
+      "url": "https://github.com/musabekisakov-imj/flutter-design-engineer/blob/9355c1ab90ed870250fb3ba979321456ff7addda/skills/flutter-accessibility/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-audit",
+      "repository": "musabekisakov-imj/flutter-design-engineer",
+      "source_path": "skills/flutter-audit/SKILL.md",
+      "source_commit": "9355c1ab90ed870250fb3ba979321456ff7addda",
+      "url": "https://github.com/musabekisakov-imj/flutter-design-engineer/blob/9355c1ab90ed870250fb3ba979321456ff7addda/skills/flutter-audit/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-design-system",
+      "repository": "musabekisakov-imj/flutter-design-engineer",
+      "source_path": "skills/flutter-design-system/SKILL.md",
+      "source_commit": "9355c1ab90ed870250fb3ba979321456ff7addda",
+      "url": "https://github.com/musabekisakov-imj/flutter-design-engineer/blob/9355c1ab90ed870250fb3ba979321456ff7addda/skills/flutter-design-system/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-design",
+      "repository": "musabekisakov-imj/flutter-design-engineer",
+      "source_path": "skills/flutter-design/SKILL.md",
+      "source_commit": "9355c1ab90ed870250fb3ba979321456ff7addda",
+      "url": "https://github.com/musabekisakov-imj/flutter-design-engineer/blob/9355c1ab90ed870250fb3ba979321456ff7addda/skills/flutter-design/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-implementation",
+      "repository": "musabekisakov-imj/flutter-design-engineer",
+      "source_path": "skills/flutter-implementation/SKILL.md",
+      "source_commit": "9355c1ab90ed870250fb3ba979321456ff7addda",
+      "url": "https://github.com/musabekisakov-imj/flutter-design-engineer/blob/9355c1ab90ed870250fb3ba979321456ff7addda/skills/flutter-implementation/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-motion",
+      "repository": "musabekisakov-imj/flutter-design-engineer",
+      "source_path": "skills/flutter-motion/SKILL.md",
+      "source_commit": "9355c1ab90ed870250fb3ba979321456ff7addda",
+      "url": "https://github.com/musabekisakov-imj/flutter-design-engineer/blob/9355c1ab90ed870250fb3ba979321456ff7addda/skills/flutter-motion/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-visual-qa",
+      "repository": "musabekisakov-imj/flutter-design-engineer",
+      "source_path": "skills/flutter-visual-qa/SKILL.md",
+      "source_commit": "9355c1ab90ed870250fb3ba979321456ff7addda",
+      "url": "https://github.com/musabekisakov-imj/flutter-design-engineer/blob/9355c1ab90ed870250fb3ba979321456ff7addda/skills/flutter-visual-qa/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "banner-design",
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_path": ".claude/skills/banner-design/SKILL.md",
+      "source_commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/8dcc92c1970fa40d204dcdcce42bda9862371501/.claude/skills/banner-design/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "brand",
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_path": ".claude/skills/brand/SKILL.md",
+      "source_commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/8dcc92c1970fa40d204dcdcce42bda9862371501/.claude/skills/brand/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "design-system",
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_path": ".claude/skills/design-system/SKILL.md",
+      "source_commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/8dcc92c1970fa40d204dcdcce42bda9862371501/.claude/skills/design-system/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "95b29e8302d486bb41278b3e0d3602637d7e059a"
+    },
+    {
+      "name": "design",
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_path": ".claude/skills/design/SKILL.md",
+      "source_commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/8dcc92c1970fa40d204dcdcce42bda9862371501/.claude/skills/design/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "slides",
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_path": ".claude/skills/slides/SKILL.md",
+      "source_commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/8dcc92c1970fa40d204dcdcce42bda9862371501/.claude/skills/slides/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "ui-styling",
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_path": ".claude/skills/ui-styling/SKILL.md",
+      "source_commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/8dcc92c1970fa40d204dcdcce42bda9862371501/.claude/skills/ui-styling/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "95b29e8302d486bb41278b3e0d3602637d7e059a"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_path": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "source_commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/8dcc92c1970fa40d204dcdcce42bda9862371501/.claude/skills/ui-ux-pro-max/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "95b29e8302d486bb41278b3e0d3602637d7e059a"
+    },
+    {
+      "name": "aspnet-core",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/aspnet-core/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/aspnet-core/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "chatgpt-apps",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/chatgpt-apps/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/chatgpt-apps/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "cli-creator",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/cli-creator/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cli-creator/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "cloudflare-deploy",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/cloudflare-deploy/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cloudflare-deploy/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "define-goal",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/define-goal/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/define-goal/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "figma-code-connect-components",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/figma-code-connect-components/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-code-connect-components/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "figma-create-design-system-rules",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/figma-create-design-system-rules/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-create-design-system-rules/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "figma-create-new-file",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/figma-create-new-file/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-create-new-file/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "figma-generate-design",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/figma-generate-design/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-design/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "figma-generate-library",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/figma-generate-library/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-library/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "figma-implement-design",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/figma-implement-design/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-implement-design/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "figma-use",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/figma-use/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-use/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "figma",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/figma/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "gh-address-comments",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/gh-address-comments/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/gh-address-comments/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "gh-fix-ci",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/gh-fix-ci/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/gh-fix-ci/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "hatch-pet",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/hatch-pet/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/hatch-pet/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "jupyter-notebook",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/jupyter-notebook/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/jupyter-notebook/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "linear",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/linear/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/linear/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "migrate-to-codex",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/migrate-to-codex/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/migrate-to-codex/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "netlify-deploy",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/netlify-deploy/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/netlify-deploy/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "notion-knowledge-capture",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/notion-knowledge-capture/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-knowledge-capture/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "notion-meeting-intelligence",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/notion-meeting-intelligence/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-meeting-intelligence/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "notion-research-documentation",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/notion-research-documentation/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-research-documentation/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "notion-spec-to-implementation",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/notion-spec-to-implementation/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-spec-to-implementation/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "openai-docs",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/openai-docs/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/openai-docs/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "pdf",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/pdf/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/pdf/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "playwright-interactive",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/playwright-interactive/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright-interactive/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "playwright",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/playwright/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "render-deploy",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/render-deploy/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/render-deploy/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "screenshot",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/screenshot/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/screenshot/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "security-best-practices",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/security-best-practices/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-best-practices/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "security-ownership-map",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/security-ownership-map/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-ownership-map/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "security-threat-model",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/security-threat-model/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-threat-model/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "sentry",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/sentry/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/sentry/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "speech",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/speech/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/speech/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "transcribe",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/transcribe/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/transcribe/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "vercel-deploy",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/vercel-deploy/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/vercel-deploy/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "winui-app",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/winui-app/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/winui-app/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "yeet",
+      "repository": "openai/skills",
+      "source_path": "skills/.curated/yeet/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/yeet/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "imagegen",
+      "repository": "openai/skills",
+      "source_path": "skills/.system/imagegen/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/imagegen/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "openai-docs",
+      "repository": "openai/skills",
+      "source_path": "skills/.system/openai-docs/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/openai-docs/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "plugin-creator",
+      "repository": "openai/skills",
+      "source_path": "skills/.system/plugin-creator/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/plugin-creator/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "skill-creator",
+      "repository": "openai/skills",
+      "source_path": "skills/.system/skill-creator/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "skill-installer",
+      "repository": "openai/skills",
+      "source_path": "skills/.system/skill-installer/SKILL.md",
+      "source_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-installer/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "impeccable",
+      "repository": "pbakaus/impeccable",
+      "source_path": ".agents/skills/impeccable/SKILL.md",
+      "source_commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+      "url": "https://github.com/pbakaus/impeccable/blob/e133001fee028d577d3640aecc107f4d6805cf34/.agents/skills/impeccable/SKILL.md",
+      "status": "staged",
+      "candidate_commit": "bc91dceb9443dfa14e8c2f4b1e50cfeb30a8d382"
+    },
+    {
+      "name": "flutter-building-forms",
+      "repository": "TheSimpleApp/flutter-app-skills",
+      "source_path": "skills/flutter-building-forms/SKILL.md",
+      "source_commit": "90502edc25ec2100ce54d12c8d8538d2928be414",
+      "url": "https://github.com/TheSimpleApp/flutter-app-skills/blob/90502edc25ec2100ce54d12c8d8538d2928be414/skills/flutter-building-forms/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-custom-design-system",
+      "repository": "TheSimpleApp/flutter-app-skills",
+      "source_path": "skills/flutter-custom-design-system/SKILL.md",
+      "source_commit": "90502edc25ec2100ce54d12c8d8538d2928be414",
+      "url": "https://github.com/TheSimpleApp/flutter-app-skills/blob/90502edc25ec2100ce54d12c8d8538d2928be414/skills/flutter-custom-design-system/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-improving-accessibility",
+      "repository": "TheSimpleApp/flutter-app-skills",
+      "source_path": "skills/flutter-improving-accessibility/SKILL.md",
+      "source_commit": "90502edc25ec2100ce54d12c8d8538d2928be414",
+      "url": "https://github.com/TheSimpleApp/flutter-app-skills/blob/90502edc25ec2100ce54d12c8d8538d2928be414/skills/flutter-improving-accessibility/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-native-ui",
+      "repository": "TheSimpleApp/flutter-app-skills",
+      "source_path": "skills/flutter-native-ui/SKILL.md",
+      "source_commit": "90502edc25ec2100ce54d12c8d8538d2928be414",
+      "url": "https://github.com/TheSimpleApp/flutter-app-skills/blob/90502edc25ec2100ce54d12c8d8538d2928be414/skills/flutter-native-ui/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "dart-concurrency",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/dart-concurrency/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/dart-concurrency/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "dart-language",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/dart-language/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/dart-language/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "flutter-accessibility",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-accessibility/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-accessibility/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-ai-integration",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-ai-integration/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-ai-integration/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-animation",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-animation/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-animation/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-app-workflow",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-app-workflow/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-app-workflow/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "flutter-architecture",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-architecture/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-architecture/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-authentication",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-authentication/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-authentication/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-background-execution",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-background-execution/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-background-execution/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-build-release",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-build-release/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-build-release/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-ci-cd",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-ci-cd/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-ci-cd/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-code-review",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-code-review/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-code-review/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "flutter-dependency-upgrades",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-dependency-upgrades/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-dependency-upgrades/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "flutter-device-testing",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-device-testing/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-device-testing/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-figma-workflow",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-figma-workflow/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-figma-workflow/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "flutter-in-app-purchases",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-in-app-purchases/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-in-app-purchases/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-localization",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-localization/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-localization/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-navigation",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-navigation/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-navigation/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-networking",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-networking/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-networking/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-notifications",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-notifications/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-notifications/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-observability",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-observability/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-observability/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-openapi-client",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-openapi-client/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-openapi-client/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-package-development",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-package-development/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-package-development/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-performance",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-performance/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-performance/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-persistence",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-persistence/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-persistence/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-platform-integration",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-platform-integration/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-platform-integration/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-product-analytics",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-product-analytics/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-product-analytics/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-responsive-layout",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-responsive-layout/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-responsive-layout/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-runtime-debugging",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-runtime-debugging/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-runtime-debugging/SKILL.md",
+      "status": "conditional",
+      "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use."
+    },
+    {
+      "name": "flutter-security",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-security/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-security/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-state-management",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-state-management/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-state-management/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-testing",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-testing/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-testing/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-text-rendering",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-text-rendering/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-text-rendering/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-ui-design",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-ui-design/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-ui-design/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-ui-patterns",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-ui-patterns/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-ui-patterns/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-visual-effects",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-visual-effects/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-visual-effects/SKILL.md",
+      "status": "reference-only"
+    },
+    {
+      "name": "flutter-webview",
+      "repository": "thienqo/flutter-skills",
+      "source_path": "skills/flutter-webview/SKILL.md",
+      "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
+      "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-webview/SKILL.md",
+      "status": "reference-only"
+    }
+  ]
+}

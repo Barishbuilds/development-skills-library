@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+coverage/
+.coverage
+.env
+.env.*
+*.key
+*.pem
+.skill-library-backups/
+.review-staging/
+.DS_Store
+Thumbs.db

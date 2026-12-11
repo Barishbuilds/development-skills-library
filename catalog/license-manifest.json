@@ -1,0 +1,417 @@
+{
+  "version": "0.1.0",
+  "packages": [
+    {
+      "package": "better-layout",
+      "spdx": "MIT",
+      "license_path": "skills/better-layout/LICENSE",
+      "notice_sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
+      "provenance": {
+        "repo": "jakubkrehel/skills",
+        "commit": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+        "entry": "skills/better-layout/SKILL.md",
+        "copyright": "2026 Jakub Krehel",
+        "notes": "Complete skill folder plus upstream repository MIT notice. Original package Markdown and optional interface metadata."
+      },
+      "files": [
+        {
+          "path": "skills/better-layout/LICENSE",
+          "sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-layout/SKILL.md",
+          "sha256": "65cd41955e7226b4b727a739e79104101a4e5c11971be17be75a589192382583",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-layout/agents/openai.yaml",
+          "sha256": "d51a2ca663c9331f8f23b7a550e5f848f83e81361e21f2280cc384e99cc0ae15",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-layout/grouping-and-alignment.md",
+          "sha256": "30057c8e063a3cb0026140c82de0c16510080c7c306876caacba1206d7e2483a",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-layout/reporting.md",
+          "sha256": "57a9bb08903f5005254bf09fe771f72f383934272812c21160041a704121ee3c",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-layout/spacing-and-adaptivity.md",
+          "sha256": "11486b4e93ade7da560c4b629d5ab51d98a6c1d4028bbf38731a646ae622ebd9",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "better-typography",
+      "spdx": "MIT",
+      "license_path": "skills/better-typography/LICENSE",
+      "notice_sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
+      "provenance": {
+        "repo": "jakubkrehel/skills",
+        "commit": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+        "entry": "skills/better-typography/SKILL.md",
+        "copyright": "2026 Jakub Krehel",
+        "notes": "Complete skill folder plus upstream repository MIT notice. Original package Markdown and optional interface metadata."
+      },
+      "files": [
+        {
+          "path": "skills/better-typography/LICENSE",
+          "sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-typography/SKILL.md",
+          "sha256": "b3ce4facc8a774baa5b456d1f1958e91bf4b12e489789ea4308a25dcdc9bf2b4",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-typography/agents/openai.yaml",
+          "sha256": "01d8b8f835112e97ba0e4d97a07775e919407ebb5aab0cce9b4fa280e66b19b8",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-typography/choosing-fonts.md",
+          "sha256": "a5c1691ebc68d09f094638ed7133a4cd67d1a58e5d59f8cebce2562540ac1b46",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-typography/css-cheat-sheet.md",
+          "sha256": "c8af752864f740583c183d1793bc6049c5e11475f4ddca16d325429f3578e3f8",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-typography/details-and-accessibility.md",
+          "sha256": "705176db1784beed8b85086dd92dcfad6658e61fa8f9d017e648005029b7ab23",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-typography/reporting.md",
+          "sha256": "f644606a4e399860501c2f106987e7d5d34518e59e427402fcaed75b0eba2991",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-typography/spacing-and-sizing.md",
+          "sha256": "c82c5951893945c50acdb631fbf73a70bddc855ff56e58ded55012199fb7c183",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-typography/variable-fonts-and-opentype.md",
+          "sha256": "bd590fbb10001e69771ddfd0eaec656d72de04eaccba45cae769dcc8c7e4963d",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-typography/wrapping-and-punctuation.md",
+          "sha256": "db373af9d72884eb5d84cd7ad89a7e62519fe3e6cb03c7aa15f1bae818072e2c",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "better-colors",
+      "spdx": "MIT",
+      "license_path": "skills/better-colors/LICENSE",
+      "notice_sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
+      "provenance": {
+        "repo": "jakubkrehel/skills",
+        "commit": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+        "entry": "skills/better-colors/SKILL.md",
+        "copyright": "2026 Jakub Krehel",
+        "notes": "Complete skill folder plus upstream repository MIT notice. Original package Markdown and optional interface metadata."
+      },
+      "files": [
+        {
+          "path": "skills/better-colors/LICENSE",
+          "sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-colors/SKILL.md",
+          "sha256": "9337ae0216848e5fde233e6aa101c98286d8e70b967c5bd96bde08a29436b17e",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-colors/agents/openai.yaml",
+          "sha256": "9568572146c8d7d1dc2e12536c2b8ea63480f83f2f2ebfcf2f9a500a56830d4a",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-colors/color-formats.md",
+          "sha256": "3218f763a4dded7a599eb27482647cb3c500d241e1b67399fe7dbf28decb4007",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-colors/color-usage.md",
+          "sha256": "2e7d775c85f7168ffb61dcf7be7b04c8928ebebc54b4848dfc49d37618bb14d0",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-colors/contrast.md",
+          "sha256": "25cbbe55c61530d6170ae11f45353c5ab8798e2781a73aea8caaf122151d1919",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-colors/palette-generation.md",
+          "sha256": "40c57150775debab7b073549c5e4a2cc8f9ec307e9045842eb57771f0e60c432",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-colors/palette-structure.md",
+          "sha256": "55b9ff6fa3064ffc3c252c06712b4e4bbd04161b3b18f90b961412a5e420285b",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-colors/reporting.md",
+          "sha256": "a1bc3a334d51ae7d48da0fb5807cecd36f4446913240edb3365793527ef16bec",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-colors/token-naming.md",
+          "sha256": "be879f4ef883f20c16b8aac3505e04c914fef2f230c601c9dec24eb36580c02a",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "better-writing",
+      "spdx": "MIT",
+      "license_path": "skills/better-writing/LICENSE",
+      "notice_sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
+      "provenance": {
+        "repo": "jakubkrehel/skills",
+        "commit": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+        "entry": "skills/better-writing/SKILL.md",
+        "copyright": "2026 Jakub Krehel",
+        "notes": "Complete skill folder plus upstream repository MIT notice. Original package Markdown and optional interface metadata."
+      },
+      "files": [
+        {
+          "path": "skills/better-writing/LICENSE",
+          "sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-writing/SKILL.md",
+          "sha256": "4e7f745ae1f6def19da579cbaa69f19d26ce7c5200d21e7bd14eb4e88fae51ce",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-writing/agents/openai.yaml",
+          "sha256": "a5aec7e0cbc87930962f139eff4341dcf87e83fd19b9447e3f614db2bc71de67",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-writing/patterns.md",
+          "sha256": "7ecc6a7d34f11cb501d31d8d3aff6e59ec211c096d0c8774daa9086a2224b2cf",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/better-writing/reporting.md",
+          "sha256": "fc0fd488c6c0ce2e1a9987ed56f4e1eba08d203546884d55d320c127453c7bcf",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "design-review",
+      "spdx": "MIT",
+      "license_path": "skills/design-review/LICENSE",
+      "notice_sha256": "c59197d6eba174ad7eda80c4bfb8af140307f523e516dfcd1903d9acc9b076b3",
+      "provenance": {
+        "repo": "humbleteam/design-review",
+        "commit": "94be2263267f18852670afc09eba34c5ccf98307",
+        "entry": "SKILL.md",
+        "copyright": "2026 Humbleteam",
+        "notes": "Exact upstream entry point, required review rubric, changelog and MIT notice. The promotional repository README and local adaptation are omitted."
+      },
+      "files": [
+        {
+          "path": "skills/design-review/CHANGELOG.md",
+          "sha256": "8e654aacb1ef181d737a2ee546ab3d4e7b07edcbdf290a77e8a58d221cb4383a",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/design-review/LICENSE",
+          "sha256": "c59197d6eba174ad7eda80c4bfb8af140307f523e516dfcd1903d9acc9b076b3",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/design-review/SKILL.md",
+          "sha256": "ff325c33a84acf8b1a8e3f384b6e74894119458a5c83971de283bd9043b8b441",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/design-review/references/review-rubric.md",
+          "sha256": "c9201794ebd3781617328b587476833f5b1c4386cfd127559e1597542f90b4ba",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "development-routing",
+      "spdx": "MIT",
+      "license_path": "skills/development-routing/LICENSE",
+      "notice_sha256": "a0c2a129802129a65ca6cb2efef9fc7aec2362d6dd0d92bb07301da481247a55",
+      "provenance": {
+        "copyright": "2026 Barishbuilds",
+        "notes": "Original public instructions written for this distribution."
+      },
+      "files": [
+        {
+          "path": "skills/development-routing/LICENSE",
+          "sha256": "a0c2a129802129a65ca6cb2efef9fc7aec2362d6dd0d92bb07301da481247a55",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/development-routing/SKILL.md",
+          "sha256": "67a7fd6641d0197fd659f672b6c1210a6e94a5c00f51e5930c5e748a28d7f3c1",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/development-routing/references/route-card.md",
+          "sha256": "2840f4767e6703cdcecc3264865f8ca516e6b03a05a8760e7c0ebf79cfdc4c74",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "interface-evidence",
+      "spdx": "MIT",
+      "license_path": "skills/interface-evidence/LICENSE",
+      "notice_sha256": "a0c2a129802129a65ca6cb2efef9fc7aec2362d6dd0d92bb07301da481247a55",
+      "provenance": {
+        "copyright": "2026 Barishbuilds",
+        "notes": "Original public instructions written for this distribution."
+      },
+      "files": [
+        {
+          "path": "skills/interface-evidence/LICENSE",
+          "sha256": "a0c2a129802129a65ca6cb2efef9fc7aec2362d6dd0d92bb07301da481247a55",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/interface-evidence/SKILL.md",
+          "sha256": "e147e5eeaa0cb737e550082370242d02f4309de89f4c7ed481ec71d3a7f8e40c",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/interface-evidence/references/ui-checks.md",
+          "sha256": "039b38f831d24288a39c5ce60ef694657623a7eab0807c52d1a15aa9d7f578bf",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "reliable-api-review",
+      "spdx": "MIT",
+      "license_path": "skills/reliable-api-review/LICENSE",
+      "notice_sha256": "a0c2a129802129a65ca6cb2efef9fc7aec2362d6dd0d92bb07301da481247a55",
+      "provenance": {
+        "copyright": "2026 Barishbuilds",
+        "notes": "Original public instructions written for this distribution."
+      },
+      "files": [
+        {
+          "path": "skills/reliable-api-review/LICENSE",
+          "sha256": "a0c2a129802129a65ca6cb2efef9fc7aec2362d6dd0d92bb07301da481247a55",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/reliable-api-review/SKILL.md",
+          "sha256": "d50d00c6e865279ad33ceef0962d64741d8927e29d15e2bad82baa3f4a67ed13",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/reliable-api-review/references/failure-ledger.md",
+          "sha256": "2947d65cb7e194a0908a2a27706800336aa9ce7d3d239f3ec9fb2c3c4377380c",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "data-consistency-review",
+      "spdx": "MIT",
+      "license_path": "skills/data-consistency-review/LICENSE",
+      "notice_sha256": "a0c2a129802129a65ca6cb2efef9fc7aec2362d6dd0d92bb07301da481247a55",
+      "provenance": {
+        "copyright": "2026 Barishbuilds",
+        "notes": "Original public instructions written for this distribution."
+      },
+      "files": [
+        {
+          "path": "skills/data-consistency-review/LICENSE",
+          "sha256": "a0c2a129802129a65ca6cb2efef9fc7aec2362d6dd0d92bb07301da481247a55",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/data-consistency-review/SKILL.md",
+          "sha256": "26305fb998466d0105e9d92dea501239d7c931ba480f5ab10068388b5f2ddb9a",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/data-consistency-review/references/recovery-cases.md",
+          "sha256": "05008bbad21422464c069d37ba5edf0e44ebcac7511cee3b1be3959aafc8a263",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "agent-feature-review",
+      "spdx": "MIT",
+      "license_path": "skills/agent-feature-review/LICENSE",
+      "notice_sha256": "a0c2a129802129a65ca6cb2efef9fc7aec2362d6dd0d92bb07301da481247a55",
+      "provenance": {
+        "copyright": "2026 Barishbuilds",
+        "notes": "Original public instructions written for this distribution."
+      },
+      "files": [
+        {
+          "path": "skills/agent-feature-review/LICENSE",
+          "sha256": "a0c2a129802129a65ca6cb2efef9fc7aec2362d6dd0d92bb07301da481247a55",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/agent-feature-review/SKILL.md",
+          "sha256": "b45f1a430949629f53e1e51a8aa0eba590e544816b097d2402f5834aaa4c128c",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/agent-feature-review/references/evaluation-record.md",
+          "sha256": "8da099ce30da5b49d3a309dc6748db87bc2cd5f067f434502c3d153913589f2d",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "skill-library-maintenance",
+      "spdx": "MIT",
+      "license_path": "skills/skill-library-maintenance/LICENSE",
+      "notice_sha256": "a0c2a129802129a65ca6cb2efef9fc7aec2362d6dd0d92bb07301da481247a55",
+      "provenance": {
+        "copyright": "2026 Barishbuilds",
+        "notes": "Original public instructions written for this distribution."
+      },
+      "files": [
+        {
+          "path": "skills/skill-library-maintenance/LICENSE",
+          "sha256": "a0c2a129802129a65ca6cb2efef9fc7aec2362d6dd0d92bb07301da481247a55",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/skill-library-maintenance/SKILL.md",
+          "sha256": "c31a2e19e9ed950335299504f679284ac2676d7ba656208d54611714033f5d6c",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/skill-library-maintenance/references/checklist.md",
+          "sha256": "8ed4fb68540459bc5db8f895c0c965244e736cb41295d5f063b16212c497a643",
+          "spdx": "MIT"
+        }
+      ]
+    }
+  ]
+}

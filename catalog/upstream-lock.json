@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "repositories": [
+    {
+      "repo": "heydamir/unslop",
+      "baseline": "3e8d27c9469ea62fd28fff3a03a9c76f47e3d174"
+    },
+    {
+      "repo": "jakubkrehel/skills",
+      "baseline": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4"
+    },
+    {
+      "repo": "mobbin/skills",
+      "baseline": "29833bd81a9d40dc35b95f5a591b4561787f040a"
+    },
+    {
+      "repo": "firebase/agent-skills",
+      "baseline": "0127caacd0ccb64873d7fa3b7736cc1642036920"
+    },
+    {
+      "repo": "trailofbits/skills",
+      "baseline": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
+    },
+    {
+      "repo": "wshobson/agents",
+      "baseline": "31c8c6b062bfdd68486c5af0792d050ea0157213"
+    },
+    {
+      "repo": "mblode/agent-skills",
+      "baseline": "6e591042c56b80dab013822d4d17f4cb0d143dcc"
+    },
+    {
+      "repo": "muris11/anti-ai-slop",
+      "baseline": "5768372bf3272c7d59c354cec3a16f5c39d036bc"
+    },
+    {
+      "repo": "wensity/skills",
+      "baseline": "ec90193fb5d7aeb84288a2c552ddd64388dcff58"
+    },
+    {
+      "repo": "nutlope/hallmark",
+      "baseline": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92"
+    },
+    {
+      "repo": "google/skills",
+      "baseline": "16ffb6b07b9941babac682eb7496fb56832066b8"
+    },
+    {
+      "repo": "anthropics/skills",
+      "baseline": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+    },
+    {
+      "repo": "blixvip/skills",
+      "baseline": null
+    },
+    {
+      "repo": "ChunkyTofuStudios/flutter-skills",
+      "baseline": "5db2b8ca817b0163deac5c5a09adda80dc62652c"
+    },
+    {
+      "repo": "connerkward/ckw-design-skill",
+      "baseline": "c8de7c8e9279648a2cbeb4021508b874e88d41f1"
+    },
+    {
+      "repo": "connerkward/deterministic-design-skill",
+      "baseline": "88658fe9cf9bcc3d66ac4778f263fb677ec6ec43"
+    },
+    {
+      "repo": "cuellarfr/design-skills",
+      "baseline": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5"
+    },
+    {
+      "repo": "edicardenas/figma-to-flutter-skill",
+      "baseline": "d28c04dcde1f68fbe09125e817259158c881e629"
+    },
+    {
+      "repo": "emilkowalski/skills",
+      "baseline": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+    },
+    {
+      "repo": "flutter/agent-plugins",
+      "baseline": "ff6d472ee66dbed566c4500edee460c94fde0a02"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "baseline": "39e9ba2941c68c8ec50c00543680137ff5bf2bea"
+    },
+    {
+      "repo": "h3nryprod01/design-taste",
+      "baseline": "3218793173ba67d88840296a45b0aec189d0a224"
+    },
+    {
+      "repo": "humbleteam/design-review",
+      "baseline": "94be2263267f18852670afc09eba34c5ccf98307"
+    },
+    {
+      "repo": "humbleteam/humbleteam",
+      "baseline": "07bb5ce2127a25bba8a19247130a1ee6a7782f33"
+    },
+    {
+      "repo": "kylezantos/design-motion-principles",
+      "baseline": "4a9ca879f24a361f4dca4174fe2da0f67b5ddee3"
+    },
+    {
+      "repo": "Leonxlnx/imagegen-skills",
+      "baseline": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e"
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "baseline": "952435f63acece7d2fcb4b4d3c1786c1c43603e0"
+    },
+    {
+      "repo": "Leonxlnx/taste-skill-classics",
+      "baseline": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305"
+    },
+    {
+      "repo": "musabekisakov-imj/flutter-design-engineer",
+      "baseline": "9355c1ab90ed870250fb3ba979321456ff7addda"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "baseline": "8dcc92c1970fa40d204dcdcce42bda9862371501"
+    },
+    {
+      "repo": "openai/skills",
+      "baseline": "49f948faa9258a0c61caceaf225e179651397431"
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "baseline": "e133001fee028d577d3640aecc107f4d6805cf34"
+    },
+    {
+      "repo": "TheSimpleApp/flutter-app-skills",
+      "baseline": "90502edc25ec2100ce54d12c8d8538d2928be414"
+    },
+    {
+      "repo": "thienqo/flutter-skills",
+      "baseline": "af9552b4f24d52c171eac6287b31500965a5b008"
+    }
+  ]
+}
