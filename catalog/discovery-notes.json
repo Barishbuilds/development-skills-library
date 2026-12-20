@@ -1,15 +1,15 @@
 {
   "approved_release": {
-    "version": "0.1.0",
-    "tag": "v0.1.0",
-    "commit": "c3350b4b7a9bc248f9eed4b70d5db1101134693f",
+    "version": "0.2.0",
+    "tag": "v0.2.0",
+    "commit": "71af965c55c6f1120f0d9c2804ae5ed887ea7ec7",
     "repository": "https://github.com/Barishbuilds/development-skills-library",
     "validation": {
-      "run": "https://github.com/Barishbuilds/development-skills-library/actions/runs/48738170444",
+      "run": "https://github.com/Barishbuilds/development-skills-library/actions/runs/50571362532",
       "windows": "passed",
       "linux": "passed",
       "macos": "passed",
-      "scope": "Published v0.1.0 Python installer tests and distribution checks. Native client discovery verified in an isolated Windows Codex session only."
+      "scope": "Published v0.2.0 Python installer tests and distribution checks across Windows, Linux and macOS. Antigravity live discovery verified for the 12 bundled Astra packages; Codex CLI discovery verified in an isolated v0.1.0 session (Codex desktop runtime check pending)."
     }
   },
   "packages": {

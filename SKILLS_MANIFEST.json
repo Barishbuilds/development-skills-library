@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "0.2.0",
-  "approved_public_release": "0.1.0",
+  "approved_public_release": "0.2.0",
   "inventory": {
     "distributed": 23,
     "upstream_entries": 315,
@@ -58,8 +58,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "reliable-api-review",
@@ -138,8 +138,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "astra-verify-done",
@@ -214,8 +214,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "interface-evidence",
@@ -290,8 +290,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "astra-verify-done",
@@ -360,8 +360,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "astra-tune-instructions",
@@ -444,8 +444,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "reliable-api-review",
@@ -520,8 +520,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "astra-task-brief",
@@ -602,8 +602,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "astra-verify-done",
@@ -676,8 +676,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "astra-spec-first",
@@ -748,8 +748,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "agent-feature-review",
@@ -828,8 +828,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "better-layout",
@@ -902,8 +902,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "astra-code-review",
@@ -976,8 +976,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "development-routing",
@@ -1064,8 +1064,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "better-typography",
@@ -1138,8 +1138,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "better-typography",
@@ -1228,8 +1228,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "better-layout",
@@ -1298,8 +1298,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "reliable-api-review",
@@ -1366,8 +1366,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "reliable-api-review"
@@ -1431,8 +1431,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "interface-evidence",
@@ -1495,8 +1495,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "skill-library-maintenance",
@@ -1563,8 +1563,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "design-review",
@@ -1631,8 +1631,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "data-consistency-review",
@@ -1693,8 +1693,8 @@
       "review": "approved distribution; verification is scoped to files, installer and available clients",
       "verification": {
         "package": "complete reviewed text package with SHA-256 and license record",
-        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
-        "client": "Windows Codex checked with two representative v0.1.0 packages"
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.2.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages"
       },
       "complementary_skills": [
         "development-routing"

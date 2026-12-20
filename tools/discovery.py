@@ -73,8 +73,8 @@ def build_discovery(root, index, packages):
                 source.update(source_path=entry['entry'])
             review = 'approved distribution; verification is scoped to files, installer and available clients'
             verification = {'package': 'complete reviewed text package with SHA-256 and license record',
-                            'runtime': 'installer exercised on Windows, Linux and macOS in v0.1.0',
-                            'client': 'Windows Codex checked with two representative v0.1.0 packages'}
+                            'runtime': 'installer exercised on Windows, Linux and macOS in v0.2.0',
+                            'client': 'Windows Codex checked with two representative v0.1.0 packages; Antigravity live discovery verified for the 12 bundled Astra packages'}
             row = {
                 'id': f'bundle:{name}', 'name': name, 'description': entry['description'],
                 'disciplines': entry['tags'], 'task_triggers': [intent], 'keywords': entry['tags'],

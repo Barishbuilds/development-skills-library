@@ -198,7 +198,7 @@ Skills are third-party instructions or original guidance, not guarantees. Review
 
 The library keeps upstream source revisions, usage boundaries, license evidence and package checksums. A public checker reports upstream changes for review; releases require separate license, dependency and content review, verified package trees, rollback evidence and publication approval.
 
-The published **v0.1.0** package and installer checks passed hosted CI on Windows, Linux and macOS. [Release CI evidence](https://github.com/Barishbuilds/development-skills-library/actions/runs/48738170444) · [Changelog](CHANGELOG.md)
+The published **v0.2.0** package and installer checks passed hosted CI on Windows, Linux and macOS. [Release CI evidence](https://github.com/Barishbuilds/development-skills-library/actions/runs/50571362532) · [Changelog](CHANGELOG.md)
 
 Original tooling and guidance are under the [MIT license](LICENSE). Bundled third-party material retains its original notices; upstream references remain subject to their respective licenses.
 
