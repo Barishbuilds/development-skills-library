@@ -5,6 +5,7 @@ The installer needs Python 3.10+. Run it from the root of a trusted checkout. St
 | Client | User-scope destination | Project-scope destination | Loading |
 | --- | --- | --- | --- |
 | Codex | `~/.agents/skills` | `.agents/skills` | Start or refresh the session and ask for the selected Skill. [Codex Skill docs](https://learn.chatgpt.com/docs/build-skills) |
+| Antigravity | `~/.agents/skills` | `.agents/skills` | Discovers `SKILL.md` directories from `~/.agents/skills` directly alongside built-in skills. Do not duplicate into Codex-only plugin paths. |
 | Claude Code | `~/.claude/skills` | `.claude/skills` | Invoke the installed Skill by name or ask Claude to use it. [Claude Code Skill docs](https://code.claude.com/docs/en/skills) |
 | Cursor | `~/.cursor/skills` | `.cursor/skills` | Use the Skills list or refer to the installed Skill in Agent mode. Confirm the search path in your client version. [Cursor Skill announcement](https://prod.cursor.com/changelog/2-4) |
 | Other Agent Skills clients | Use its documented user directory | Use its documented project directory | Copy the complete folder with `--dest`. Check [the Agent Skills specification](https://agentskills.io/specification) and your client's discovery rules. |

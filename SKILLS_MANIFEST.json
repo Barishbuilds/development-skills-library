@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "0.1.1",
+  "version": "0.2.0",
   "approved_public_release": "0.1.0",
   "inventory": {
-    "distributed": 11,
-    "upstream_entries": 299,
-    "upstream_repositories": 34
+    "distributed": 23,
+    "upstream_entries": 315,
+    "upstream_repositories": 35
   },
   "metadata_notes": "Null or empty upstream metadata means this library has not verified it; consult the pinned upstream instruction.",
   "skills": [
@@ -73,6 +73,924 @@
         "commit": null,
         "source_path": "skills/agent-feature-review/SKILL.md",
         "url": null
+      }
+    },
+    {
+      "id": "bundle:astra-code-review",
+      "name": "astra-code-review",
+      "description": "Create concise invariant-based code review rules with safe paths, validate them on three changes, and report prioritized findings with file and line evidence.",
+      "disciplines": [
+        "code-review",
+        "testing",
+        "quality",
+        "workflow"
+      ],
+      "task_triggers": [
+        "review pull requests or diffs using invariant-based project rules with safe paths"
+      ],
+      "keywords": [
+        "code-review",
+        "testing",
+        "quality",
+        "workflow"
+      ],
+      "instruction": {
+        "path": "skills/astra-code-review/SKILL.md",
+        "url": null
+      },
+      "resources": [
+        {
+          "path": "skills/astra-code-review/agents/openai.yaml",
+          "url": null
+        },
+        {
+          "path": "skills/astra-code-review/references/review.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-code-review/references/rules.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-code-review/references/scan.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-code-review/references/sources.md",
+          "url": null
+        }
+      ],
+      "frameworks_and_platforms": [
+        "cross-client (Codex /review noted)"
+      ],
+      "installation": {
+        "available": true,
+        "status": "active"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "Python 3.10+ for the supplied installer, or copy into a compatible Agent Skills directory."
+      ],
+      "license": {
+        "spdx": "MIT",
+        "record": "skills/astra-code-review/LICENSE"
+      },
+      "review": "approved distribution; verification is scoped to files, installer and available clients",
+      "verification": {
+        "package": "complete reviewed text package with SHA-256 and license record",
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages"
+      },
+      "complementary_skills": [
+        "astra-verify-done",
+        "reliable-api-review"
+      ],
+      "limitations": [
+        "Client discovery outside the verified Windows Codex example remains unverified."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-code-review/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-code-review/SKILL.md"
+      }
+    },
+    {
+      "id": "bundle:astra-motion",
+      "name": "astra-motion",
+      "description": "Plan web animation, canvas/WebGL scenes or short videos, build a static frame first, and verify key frames, timing and reduced motion.",
+      "disciplines": [
+        "design",
+        "motion",
+        "verification",
+        "accessibility"
+      ],
+      "task_triggers": [
+        "design and verify motion, animation or short video frame by frame with reduced-motion checks"
+      ],
+      "keywords": [
+        "design",
+        "motion",
+        "verification",
+        "accessibility"
+      ],
+      "instruction": {
+        "path": "skills/astra-motion/SKILL.md",
+        "url": null
+      },
+      "resources": [
+        {
+          "path": "skills/astra-motion/agents/openai.yaml",
+          "url": null
+        },
+        {
+          "path": "skills/astra-motion/references/checking.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-motion/references/design.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-motion/references/sources.md",
+          "url": null
+        }
+      ],
+      "frameworks_and_platforms": [
+        "web animation and video workflows (optional hyperframes, remotion or game-studio plugins noted)"
+      ],
+      "installation": {
+        "available": true,
+        "status": "active"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "Python 3.10+ for the supplied installer, or copy into a compatible Agent Skills directory."
+      ],
+      "license": {
+        "spdx": "MIT",
+        "record": "skills/astra-motion/LICENSE"
+      },
+      "review": "approved distribution; verification is scoped to files, installer and available clients",
+      "verification": {
+        "package": "complete reviewed text package with SHA-256 and license record",
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages"
+      },
+      "complementary_skills": [
+        "interface-evidence",
+        "design-review"
+      ],
+      "limitations": [
+        "Client discovery outside the verified Windows Codex example remains unverified."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-motion/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-motion/SKILL.md"
+      }
+    },
+    {
+      "id": "bundle:astra-refactor",
+      "name": "astra-refactor",
+      "description": "Refactor or migrate code safely with one theme per pass, explicit current behavior, a smallest before/after check, and removal of old paths by default.",
+      "disciplines": [
+        "refactoring",
+        "migration",
+        "testing",
+        "workflow"
+      ],
+      "task_triggers": [
+        "refactor or migrate code safely one theme per pass with regression checks"
+      ],
+      "keywords": [
+        "refactoring",
+        "migration",
+        "testing",
+        "workflow"
+      ],
+      "instruction": {
+        "path": "skills/astra-refactor/SKILL.md",
+        "url": null
+      },
+      "resources": [
+        {
+          "path": "skills/astra-refactor/agents/openai.yaml",
+          "url": null
+        },
+        {
+          "path": "skills/astra-refactor/references/migrations.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-refactor/references/sources.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-refactor/references/tests.md",
+          "url": null
+        }
+      ],
+      "frameworks_and_platforms": [
+        "cross-client"
+      ],
+      "installation": {
+        "available": true,
+        "status": "active"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "Python 3.10+ for the supplied installer, or copy into a compatible Agent Skills directory."
+      ],
+      "license": {
+        "spdx": "MIT",
+        "record": "skills/astra-refactor/LICENSE"
+      },
+      "review": "approved distribution; verification is scoped to files, installer and available clients",
+      "verification": {
+        "package": "complete reviewed text package with SHA-256 and license record",
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages"
+      },
+      "complementary_skills": [
+        "astra-verify-done",
+        "astra-code-review"
+      ],
+      "limitations": [
+        "Client discovery outside the verified Windows Codex example remains unverified."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-refactor/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-refactor/SKILL.md"
+      }
+    },
+    {
+      "id": "bundle:astra-retro",
+      "name": "astra-retro",
+      "description": "Run a short retrospective after a repeated agent mistake and propose one concrete line for AGENTS.md with backup and diff.",
+      "disciplines": [
+        "agent",
+        "maintenance",
+        "workflow"
+      ],
+      "task_triggers": [
+        "prevent repeated agent mistakes with one concrete AGENTS.md rule after a retro"
+      ],
+      "keywords": [
+        "agent",
+        "maintenance",
+        "workflow"
+      ],
+      "instruction": {
+        "path": "skills/astra-retro/SKILL.md",
+        "url": null
+      },
+      "resources": [
+        {
+          "path": "skills/astra-retro/agents/openai.yaml",
+          "url": null
+        },
+        {
+          "path": "skills/astra-retro/references/edge-cases.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-retro/references/quotes.md",
+          "url": null
+        }
+      ],
+      "frameworks_and_platforms": [
+        "cross-client"
+      ],
+      "installation": {
+        "available": true,
+        "status": "active"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "Python 3.10+ for the supplied installer, or copy into a compatible Agent Skills directory."
+      ],
+      "license": {
+        "spdx": "MIT",
+        "record": "skills/astra-retro/LICENSE"
+      },
+      "review": "approved distribution; verification is scoped to files, installer and available clients",
+      "verification": {
+        "package": "complete reviewed text package with SHA-256 and license record",
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages"
+      },
+      "complementary_skills": [
+        "astra-tune-instructions",
+        "development-routing"
+      ],
+      "limitations": [
+        "Client discovery outside the verified Windows Codex example remains unverified."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-retro/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-retro/SKILL.md"
+      }
+    },
+    {
+      "id": "bundle:astra-security",
+      "name": "astra-security",
+      "description": "Draft SECURITY.md and a threat model, run a scoped security review, and document opt-in secret denial, MCP sandboxing and approval rules.",
+      "disciplines": [
+        "security",
+        "threat-model",
+        "mcp",
+        "workflow"
+      ],
+      "task_triggers": [
+        "perform a security review, create a threat model and review opt-in secret or MCP protections"
+      ],
+      "keywords": [
+        "security",
+        "threat-model",
+        "mcp",
+        "workflow"
+      ],
+      "instruction": {
+        "path": "skills/astra-security/SKILL.md",
+        "url": null
+      },
+      "resources": [
+        {
+          "path": "skills/astra-security/agents/openai.yaml",
+          "url": null
+        },
+        {
+          "path": "skills/astra-security/references/approvals.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-security/references/permissions.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-security/references/review.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-security/references/sources.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-security/references/threat-model.md",
+          "url": null
+        }
+      ],
+      "frameworks_and_platforms": [
+        "cross-client (opt-in Codex sandbox notes)"
+      ],
+      "installation": {
+        "available": true,
+        "status": "active"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "Python 3.10+ for the supplied installer, or copy into a compatible Agent Skills directory."
+      ],
+      "license": {
+        "spdx": "MIT",
+        "record": "skills/astra-security/LICENSE"
+      },
+      "review": "approved distribution; verification is scoped to files, installer and available clients",
+      "verification": {
+        "package": "complete reviewed text package with SHA-256 and license record",
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages"
+      },
+      "complementary_skills": [
+        "reliable-api-review",
+        "agent-feature-review"
+      ],
+      "limitations": [
+        "Client discovery outside the verified Windows Codex example remains unverified."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-security/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-security/SKILL.md"
+      }
+    },
+    {
+      "id": "bundle:astra-spec-first",
+      "name": "astra-spec-first",
+      "description": "Plan a larger build before writing code by interviewing for requirements, writing a short spec or PLANS.md, mocking up UI as HTML, and building piece by piece.",
+      "disciplines": [
+        "planning",
+        "architecture",
+        "design",
+        "workflow"
+      ],
+      "task_triggers": [
+        "plan a big new feature, app or UI with a short spec and mockup before coding"
+      ],
+      "keywords": [
+        "planning",
+        "architecture",
+        "design",
+        "workflow"
+      ],
+      "instruction": {
+        "path": "skills/astra-spec-first/SKILL.md",
+        "url": null
+      },
+      "resources": [
+        {
+          "path": "skills/astra-spec-first/agents/openai.yaml",
+          "url": null
+        },
+        {
+          "path": "skills/astra-spec-first/references/interview.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-spec-first/references/sources.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-spec-first/references/spec.md",
+          "url": null
+        }
+      ],
+      "frameworks_and_platforms": [
+        "cross-client"
+      ],
+      "installation": {
+        "available": true,
+        "status": "active"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "Python 3.10+ for the supplied installer, or copy into a compatible Agent Skills directory."
+      ],
+      "license": {
+        "spdx": "MIT",
+        "record": "skills/astra-spec-first/LICENSE"
+      },
+      "review": "approved distribution; verification is scoped to files, installer and available clients",
+      "verification": {
+        "package": "complete reviewed text package with SHA-256 and license record",
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages"
+      },
+      "complementary_skills": [
+        "astra-task-brief",
+        "astra-ui"
+      ],
+      "limitations": [
+        "Client discovery outside the verified Windows Codex example remains unverified."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-spec-first/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-spec-first/SKILL.md"
+      }
+    },
+    {
+      "id": "bundle:astra-subagents",
+      "name": "astra-subagents",
+      "description": "Plan bounded parallel work across subagents with one brief per agent, one writer per file, optional worktrees, and evidence-based merging.",
+      "disciplines": [
+        "agent",
+        "orchestration",
+        "workflow"
+      ],
+      "task_triggers": [
+        "plan and coordinate parallel multi-agent work safely with clear ownership and merge evidence"
+      ],
+      "keywords": [
+        "agent",
+        "orchestration",
+        "workflow"
+      ],
+      "instruction": {
+        "path": "skills/astra-subagents/SKILL.md",
+        "url": null
+      },
+      "resources": [
+        {
+          "path": "skills/astra-subagents/agents/openai.yaml",
+          "url": null
+        },
+        {
+          "path": "skills/astra-subagents/references/asking.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-subagents/references/brief.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-subagents/references/setup.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-subagents/references/sources.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-subagents/references/worktrees.md",
+          "url": null
+        }
+      ],
+      "frameworks_and_platforms": [
+        "Codex and compatible multi-agent clients (Codex /subagents and worktree commands noted)"
+      ],
+      "installation": {
+        "available": true,
+        "status": "active"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "Python 3.10+ for the supplied installer, or copy into a compatible Agent Skills directory."
+      ],
+      "license": {
+        "spdx": "MIT",
+        "record": "skills/astra-subagents/LICENSE"
+      },
+      "review": "approved distribution; verification is scoped to files, installer and available clients",
+      "verification": {
+        "package": "complete reviewed text package with SHA-256 and license record",
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages"
+      },
+      "complementary_skills": [
+        "astra-verify-done",
+        "astra-refactor"
+      ],
+      "limitations": [
+        "Client discovery outside the verified Windows Codex example remains unverified."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-subagents/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-subagents/SKILL.md"
+      }
+    },
+    {
+      "id": "bundle:astra-task-brief",
+      "name": "astra-task-brief",
+      "description": "Turn a rough request into a structured brief with Goal, Context, Constraints, Done when, a proof command and blocker rules.",
+      "disciplines": [
+        "planning",
+        "workflow",
+        "verification"
+      ],
+      "task_triggers": [
+        "write a structured task brief before a non-trivial coding task"
+      ],
+      "keywords": [
+        "planning",
+        "workflow",
+        "verification"
+      ],
+      "instruction": {
+        "path": "skills/astra-task-brief/SKILL.md",
+        "url": null
+      },
+      "resources": [
+        {
+          "path": "skills/astra-task-brief/agents/openai.yaml",
+          "url": null
+        },
+        {
+          "path": "skills/astra-task-brief/references/notes.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-task-brief/references/procedure.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-task-brief/references/template.md",
+          "url": null
+        }
+      ],
+      "frameworks_and_platforms": [
+        "cross-client"
+      ],
+      "installation": {
+        "available": true,
+        "status": "active"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "Python 3.10+ for the supplied installer, or copy into a compatible Agent Skills directory."
+      ],
+      "license": {
+        "spdx": "MIT",
+        "record": "skills/astra-task-brief/LICENSE"
+      },
+      "review": "approved distribution; verification is scoped to files, installer and available clients",
+      "verification": {
+        "package": "complete reviewed text package with SHA-256 and license record",
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages"
+      },
+      "complementary_skills": [
+        "astra-spec-first",
+        "astra-verify-done"
+      ],
+      "limitations": [
+        "Client discovery outside the verified Windows Codex example remains unverified."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-task-brief/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-task-brief/SKILL.md"
+      }
+    },
+    {
+      "id": "bundle:astra-tune-instructions",
+      "name": "astra-tune-instructions",
+      "description": "Audit and trim AGENTS.md, custom instructions and prompts one group of rules at a time, with backups and a diff.",
+      "disciplines": [
+        "agent",
+        "prompts",
+        "maintenance",
+        "workflow"
+      ],
+      "task_triggers": [
+        "audit and trim AGENTS.md, custom instructions and legacy prompts with backups and diffs"
+      ],
+      "keywords": [
+        "agent",
+        "prompts",
+        "maintenance",
+        "workflow"
+      ],
+      "instruction": {
+        "path": "skills/astra-tune-instructions/SKILL.md",
+        "url": null
+      },
+      "resources": [
+        {
+          "path": "skills/astra-tune-instructions/agents/openai.yaml",
+          "url": null
+        },
+        {
+          "path": "skills/astra-tune-instructions/references/evals.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-tune-instructions/references/procedure.md",
+          "url": null
+        }
+      ],
+      "frameworks_and_platforms": [
+        "cross-client (Codex path examples)"
+      ],
+      "installation": {
+        "available": true,
+        "status": "active"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "Python 3.10+ for the supplied installer, or copy into a compatible Agent Skills directory."
+      ],
+      "license": {
+        "spdx": "MIT",
+        "record": "skills/astra-tune-instructions/LICENSE"
+      },
+      "review": "approved distribution; verification is scoped to files, installer and available clients",
+      "verification": {
+        "package": "complete reviewed text package with SHA-256 and license record",
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages"
+      },
+      "complementary_skills": [
+        "agent-feature-review",
+        "skill-library-maintenance"
+      ],
+      "limitations": [
+        "Client discovery outside the verified Windows Codex example remains unverified."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-tune-instructions/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-tune-instructions/SKILL.md"
+      }
+    },
+    {
+      "id": "bundle:astra-ui",
+      "name": "astra-ui",
+      "description": "Build UI from an accepted visual concept and compact design system, then verify desktop and mobile renders with a fidelity ledger.",
+      "disciplines": [
+        "design",
+        "ui",
+        "verification",
+        "accessibility"
+      ],
+      "task_triggers": [
+        "build or fix UI matching an accepted visual concept and verify desktop and mobile renders"
+      ],
+      "keywords": [
+        "design",
+        "ui",
+        "verification",
+        "accessibility"
+      ],
+      "instruction": {
+        "path": "skills/astra-ui/SKILL.md",
+        "url": null
+      },
+      "resources": [
+        {
+          "path": "skills/astra-ui/agents/openai.yaml",
+          "url": null
+        },
+        {
+          "path": "skills/astra-ui/references/build.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-ui/references/check.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-ui/references/design.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-ui/references/sources.md",
+          "url": null
+        }
+      ],
+      "frameworks_and_platforms": [
+        "web and compatible browser-enabled clients (Codex built-in browser or Playwright)"
+      ],
+      "installation": {
+        "available": true,
+        "status": "active"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "Python 3.10+ for the supplied installer, or copy into a compatible Agent Skills directory."
+      ],
+      "license": {
+        "spdx": "MIT",
+        "record": "skills/astra-ui/LICENSE"
+      },
+      "review": "approved distribution; verification is scoped to files, installer and available clients",
+      "verification": {
+        "package": "complete reviewed text package with SHA-256 and license record",
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages"
+      },
+      "complementary_skills": [
+        "better-layout",
+        "better-typography",
+        "interface-evidence",
+        "design-review"
+      ],
+      "limitations": [
+        "Client discovery outside the verified Windows Codex example remains unverified."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-ui/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-ui/SKILL.md"
+      }
+    },
+    {
+      "id": "bundle:astra-verify-done",
+      "name": "astra-verify-done",
+      "description": "Run a final verification pass against Done when using the real proof command, diff review and an honest coverage note.",
+      "disciplines": [
+        "verification",
+        "testing",
+        "qa",
+        "workflow"
+      ],
+      "task_triggers": [
+        "verify that a task is done using proof commands, diff review and coverage gaps"
+      ],
+      "keywords": [
+        "verification",
+        "testing",
+        "qa",
+        "workflow"
+      ],
+      "instruction": {
+        "path": "skills/astra-verify-done/SKILL.md",
+        "url": null
+      },
+      "resources": [
+        {
+          "path": "skills/astra-verify-done/agents/openai.yaml",
+          "url": null
+        },
+        {
+          "path": "skills/astra-verify-done/references/edge-cases.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-verify-done/references/quotes.md",
+          "url": null
+        }
+      ],
+      "frameworks_and_platforms": [
+        "cross-client (optional Codex /review)"
+      ],
+      "installation": {
+        "available": true,
+        "status": "active"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "Python 3.10+ for the supplied installer, or copy into a compatible Agent Skills directory."
+      ],
+      "license": {
+        "spdx": "MIT",
+        "record": "skills/astra-verify-done/LICENSE"
+      },
+      "review": "approved distribution; verification is scoped to files, installer and available clients",
+      "verification": {
+        "package": "complete reviewed text package with SHA-256 and license record",
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages"
+      },
+      "complementary_skills": [
+        "astra-code-review",
+        "astra-task-brief"
+      ],
+      "limitations": [
+        "Client discovery outside the verified Windows Codex example remains unverified."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-verify-done/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-verify-done/SKILL.md"
+      }
+    },
+    {
+      "id": "bundle:astra-wiki",
+      "name": "astra-wiki",
+      "description": "Maintain a short repository wiki in docs/wiki (index.md, log.md and topic pages) so new sessions start with prior project context.",
+      "disciplines": [
+        "documentation",
+        "continuity",
+        "workflow"
+      ],
+      "task_triggers": [
+        "maintain project continuity across chats with a docs/wiki knowledge base"
+      ],
+      "keywords": [
+        "documentation",
+        "continuity",
+        "workflow"
+      ],
+      "instruction": {
+        "path": "skills/astra-wiki/SKILL.md",
+        "url": null
+      },
+      "resources": [
+        {
+          "path": "skills/astra-wiki/agents/openai.yaml",
+          "url": null
+        },
+        {
+          "path": "skills/astra-wiki/references/lint.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-wiki/references/query.md",
+          "url": null
+        },
+        {
+          "path": "skills/astra-wiki/references/setup.md",
+          "url": null
+        }
+      ],
+      "frameworks_and_platforms": [
+        "cross-client"
+      ],
+      "installation": {
+        "available": true,
+        "status": "active"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "Python 3.10+ for the supplied installer, or copy into a compatible Agent Skills directory."
+      ],
+      "license": {
+        "spdx": "MIT",
+        "record": "skills/astra-wiki/LICENSE"
+      },
+      "review": "approved distribution; verification is scoped to files, installer and available clients",
+      "verification": {
+        "package": "complete reviewed text package with SHA-256 and license record",
+        "runtime": "installer exercised on Windows, Linux and macOS in v0.1.0",
+        "client": "Windows Codex checked with two representative v0.1.0 packages"
+      },
+      "complementary_skills": [
+        "development-routing",
+        "data-consistency-review"
+      ],
+      "limitations": [
+        "Client discovery outside the verified Windows Codex example remains unverified."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-wiki/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-wiki/SKILL.md"
       }
     },
     {
@@ -740,7 +1658,7 @@
         "verification"
       ],
       "task_triggers": [
-        "release checks, upstream monitoring and rollback"
+        "discover, review and update Agent Skills, release checks, upstream monitoring and rollback"
       ],
       "keywords": [
         "maintenance",
@@ -2069,6 +2987,320 @@
         "commit": "49f948faa9258a0c61caceaf225e179651397431",
         "source_path": "skills/.curated/aspnet-core/SKILL.md",
         "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/aspnet-core/SKILL.md"
+      }
+    },
+    {
+      "id": "51bodila/101-percent-of-astra-6.3:skills/astra-evals/SKILL.md",
+      "name": "astra-evals",
+      "description": "Test whether an AGENTS.md rule or Skill helps by replaying tasks with and without the change and running should-trigger and should-not-trigger prompt sets.",
+      "disciplines": [
+        "agent",
+        "evals",
+        "testing",
+        "prompts"
+      ],
+      "task_triggers": [
+        "agent instruction evaluation",
+        "skill evals",
+        "rule replay testing",
+        "should_trigger test"
+      ],
+      "keywords": [
+        "astra-evals",
+        "astra",
+        "evals",
+        "agent instruction evaluation",
+        "skill evals",
+        "rule replay testing",
+        "should_trigger test"
+      ],
+      "instruction": {
+        "path": "skills/astra-evals/SKILL.md",
+        "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-evals/SKILL.md"
+      },
+      "resources": [
+        {
+          "path": "skills/astra-evals/references/replay.md",
+          "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-evals/references/replay.md"
+        },
+        {
+          "path": "skills/astra-evals/references/skill-evals.md",
+          "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-evals/references/skill-evals.md"
+        },
+        {
+          "path": "skills/astra-evals/references/descriptions.md",
+          "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-evals/references/descriptions.md"
+        },
+        {
+          "path": "skills/astra-evals/references/local-tests.md",
+          "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-evals/references/local-tests.md"
+        },
+        {
+          "path": "skills/astra-evals/references/sources.md",
+          "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-evals/references/sources.md"
+        }
+      ],
+      "frameworks_and_platforms": [
+        "Codex CLI (`codex exec --json`)"
+      ],
+      "installation": {
+        "available": false,
+        "status": "conditional"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "Isolated git worktree or temporary clone (never the active working checkout).",
+        "Codex CLI supporting `codex exec --worktree --sandbox workspace-write --json` for automated JSONL scoring.",
+        "Approval for multi-run token usage when replaying baseline vs modified rules."
+      ],
+      "license": {
+        "spdx": null,
+        "record": "Check the exact upstream license and resource rights."
+      },
+      "review": "upstream index and pinned reference only",
+      "verification": {
+        "package": "not bundled",
+        "runtime": "not verified for this distribution"
+      },
+      "complementary_skills": [
+        "agent-feature-review",
+        "astra-tune-instructions"
+      ],
+      "limitations": [
+        "Package content and runtime are outside this distribution. Unlisted companions and license details require upstream review."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-evals/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-evals/SKILL.md"
+      }
+    },
+    {
+      "id": "51bodila/101-percent-of-astra-6.3:skills/astra-overnight/SKILL.md",
+      "name": "astra-overnight",
+      "description": "Run a bounded overnight optimization loop targeting one numeric metric with one commit per try and automatic revert on regression.",
+      "disciplines": [
+        "optimization",
+        "experiments",
+        "workflow"
+      ],
+      "task_triggers": [
+        "overnight loop",
+        "autoresearch",
+        "metric optimization loop"
+      ],
+      "keywords": [
+        "astra-overnight",
+        "astra",
+        "overnight",
+        "overnight loop",
+        "autoresearch",
+        "metric optimization loop"
+      ],
+      "instruction": {
+        "path": "skills/astra-overnight/SKILL.md",
+        "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-overnight/SKILL.md"
+      },
+      "resources": [
+        {
+          "path": "skills/astra-overnight/references/setup.md",
+          "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-overnight/references/setup.md"
+        },
+        {
+          "path": "skills/astra-overnight/references/morning.md",
+          "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-overnight/references/morning.md"
+        },
+        {
+          "path": "skills/astra-overnight/references/karpathy.md",
+          "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-overnight/references/karpathy.md"
+        }
+      ],
+      "frameworks_and_platforms": [
+        "Git",
+        "Codex CLI 0.178.0+ /goal token budget recommended"
+      ],
+      "installation": {
+        "available": false,
+        "status": "conditional"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "A single deterministic metric command and read-only evaluator/tests.",
+        "Dedicated fresh branch, clean working tree and explicit time/token budget approval.",
+        "No production data, real money, new dependencies or unapproved network calls."
+      ],
+      "license": {
+        "spdx": null,
+        "record": "Check the exact upstream license and resource rights."
+      },
+      "review": "upstream index and pinned reference only",
+      "verification": {
+        "package": "not bundled",
+        "runtime": "not verified for this distribution"
+      },
+      "complementary_skills": [
+        "astra-task-brief",
+        "astra-verify-done"
+      ],
+      "limitations": [
+        "Package content and runtime are outside this distribution. Unlisted companions and license details require upstream review."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-overnight/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-overnight/SKILL.md"
+      }
+    },
+    {
+      "id": "51bodila/101-percent-of-astra-6.3:skills/astra-persistent-mode/SKILL.md",
+      "name": "astra-persistent-mode",
+      "description": "Decide whether a long-running task with a verifiable check suits Codex/OpenAI Persistent mode and draft its brief with scope limits and time budget.",
+      "disciplines": [
+        "agent",
+        "workflow",
+        "long-running"
+      ],
+      "task_triggers": [
+        "persistent mode",
+        "long-running autonomous task",
+        "/goal brief"
+      ],
+      "keywords": [
+        "astra-persistent-mode",
+        "astra",
+        "persistent",
+        "mode",
+        "persistent mode",
+        "long-running autonomous task",
+        "/goal brief"
+      ],
+      "instruction": {
+        "path": "skills/astra-persistent-mode/SKILL.md",
+        "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-persistent-mode/SKILL.md"
+      },
+      "resources": [
+        {
+          "path": "skills/astra-persistent-mode/references/fit.md",
+          "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-persistent-mode/references/fit.md"
+        },
+        {
+          "path": "skills/astra-persistent-mode/references/start.md",
+          "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-persistent-mode/references/start.md"
+        },
+        {
+          "path": "skills/astra-persistent-mode/references/brief.md",
+          "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-persistent-mode/references/brief.md"
+        }
+      ],
+      "frameworks_and_platforms": [
+        "Codex CLI 0.178.0+",
+        "ChatGPT desktop app",
+        "OpenAI Responses API beta"
+      ],
+      "installation": {
+        "available": false,
+        "status": "conditional"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "Codex CLI 0.178.0+ (/goal, /persistent), ChatGPT desktop Persistent mode, or OpenAI Responses API beta.",
+        "A verifier that can fail (test, constraint check or measurable metric).",
+        "Explicit user approval for increased token consumption and strict scope limits."
+      ],
+      "license": {
+        "spdx": null,
+        "record": "Check the exact upstream license and resource rights."
+      },
+      "review": "upstream index and pinned reference only",
+      "verification": {
+        "package": "not bundled",
+        "runtime": "not verified for this distribution"
+      },
+      "complementary_skills": [
+        "astra-task-brief",
+        "astra-verify-done"
+      ],
+      "limitations": [
+        "Package content and runtime are outside this distribution. Unlisted companions and license details require upstream review."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-persistent-mode/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-persistent-mode/SKILL.md"
+      }
+    },
+    {
+      "id": "51bodila/101-percent-of-astra-6.3:skills/astra-pick-effort/SKILL.md",
+      "name": "astra-pick-effort",
+      "description": "Guidance for choosing between GPT-6.2 Sol and GPT-6.3 Astra, reasoning effort levels and Fast speed pricing.",
+      "disciplines": [
+        "agent",
+        "cost",
+        "workflow"
+      ],
+      "task_triggers": [
+        "model selection",
+        "reasoning effort",
+        "GPT-6.3 Astra effort",
+        "codex profile"
+      ],
+      "keywords": [
+        "astra-pick-effort",
+        "astra",
+        "pick",
+        "effort",
+        "model selection",
+        "reasoning effort",
+        "GPT-6.3 Astra effort",
+        "codex profile"
+      ],
+      "instruction": {
+        "path": "skills/astra-pick-effort/SKILL.md",
+        "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-pick-effort/SKILL.md"
+      },
+      "resources": [
+        {
+          "path": "skills/astra-pick-effort/references/quotes.md",
+          "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-pick-effort/references/quotes.md"
+        }
+      ],
+      "frameworks_and_platforms": [
+        "OpenAI GPT-6.3 Astra",
+        "OpenAI GPT-6.2 Sol",
+        "Codex CLI 0.134.0+"
+      ],
+      "installation": {
+        "available": false,
+        "status": "reference-only"
+      },
+      "dependencies": [],
+      "prerequisites": [
+        "Reference-only OpenAI/Codex model and pricing guidance; verify current pricing and availability before relying on specific figures."
+      ],
+      "license": {
+        "spdx": null,
+        "record": "Check the exact upstream license and resource rights."
+      },
+      "review": "upstream index and pinned reference only",
+      "verification": {
+        "package": "not bundled",
+        "runtime": "not verified for this distribution"
+      },
+      "complementary_skills": [
+        "astra-task-brief",
+        "agent-feature-review"
+      ],
+      "limitations": [
+        "Package content and runtime are outside this distribution. Unlisted companions and license details require upstream review."
+      ],
+      "source": {
+        "repository": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "source_path": "skills/astra-pick-effort/SKILL.md",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-pick-effort/SKILL.md"
       }
     },
     {

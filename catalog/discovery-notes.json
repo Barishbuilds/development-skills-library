@@ -94,20 +94,132 @@
     ],
     "skill-library-maintenance": [
       "Agent Skills clients",
-      "release checks, upstream monitoring and rollback",
+      "discover, review and update Agent Skills, release checks, upstream monitoring and rollback",
       [
         "development-routing"
+      ]
+    ],
+    "astra-tune-instructions": [
+      "cross-client (Codex path examples)",
+      "audit and trim AGENTS.md, custom instructions and legacy prompts with backups and diffs",
+      [
+        "agent-feature-review",
+        "skill-library-maintenance"
+      ]
+    ],
+    "astra-task-brief": [
+      "cross-client",
+      "write a structured task brief before a non-trivial coding task",
+      [
+        "astra-spec-first",
+        "astra-verify-done"
+      ]
+    ],
+    "astra-spec-first": [
+      "cross-client",
+      "plan a big new feature, app or UI with a short spec and mockup before coding",
+      [
+        "astra-task-brief",
+        "astra-ui"
+      ]
+    ],
+    "astra-verify-done": [
+      "cross-client (optional Codex /review)",
+      "verify that a task is done using proof commands, diff review and coverage gaps",
+      [
+        "astra-code-review",
+        "astra-task-brief"
+      ]
+    ],
+    "astra-retro": [
+      "cross-client",
+      "prevent repeated agent mistakes with one concrete AGENTS.md rule after a retro",
+      [
+        "astra-tune-instructions",
+        "development-routing"
+      ]
+    ],
+    "astra-wiki": [
+      "cross-client",
+      "maintain project continuity across chats with a docs/wiki knowledge base",
+      [
+        "development-routing",
+        "data-consistency-review"
+      ]
+    ],
+    "astra-subagents": [
+      "Codex and compatible multi-agent clients (Codex /subagents and worktree commands noted)",
+      "plan and coordinate parallel multi-agent work safely with clear ownership and merge evidence",
+      [
+        "astra-verify-done",
+        "astra-refactor"
+      ]
+    ],
+    "astra-ui": [
+      "web and compatible browser-enabled clients (Codex built-in browser or Playwright)",
+      "build or fix UI matching an accepted visual concept and verify desktop and mobile renders",
+      [
+        "better-layout",
+        "better-typography",
+        "interface-evidence",
+        "design-review"
+      ]
+    ],
+    "astra-motion": [
+      "web animation and video workflows (optional hyperframes, remotion or game-studio plugins noted)",
+      "design and verify motion, animation or short video frame by frame with reduced-motion checks",
+      [
+        "interface-evidence",
+        "design-review"
+      ]
+    ],
+    "astra-refactor": [
+      "cross-client",
+      "refactor or migrate code safely one theme per pass with regression checks",
+      [
+        "astra-verify-done",
+        "astra-code-review"
+      ]
+    ],
+    "astra-code-review": [
+      "cross-client (Codex /review noted)",
+      "review pull requests or diffs using invariant-based project rules with safe paths",
+      [
+        "astra-verify-done",
+        "reliable-api-review"
+      ]
+    ],
+    "astra-security": [
+      "cross-client (opt-in Codex sandbox notes)",
+      "perform a security review, create a threat model and review opt-in secret or MCP protections",
+      [
+        "reliable-api-review",
+        "agent-feature-review"
       ]
     ]
   },
   "upstream": {
     "musabekisakov-imj/flutter-design-engineer|skills/flutter-motion/SKILL.md": {
       "description": "Design purposeful Flutter motion with native transitions and explicit interruption behavior.",
-      "disciplines": ["flutter", "motion", "accessibility"],
-      "task_triggers": ["native Flutter animations", "Flutter motion", "reduced motion"],
-      "frameworks": ["Flutter"],
-      "companions": ["references/motion.md"],
-      "complementary_skills": ["interface-evidence"]
+      "disciplines": [
+        "flutter",
+        "motion",
+        "accessibility"
+      ],
+      "task_triggers": [
+        "native Flutter animations",
+        "Flutter motion",
+        "reduced motion"
+      ],
+      "frameworks": [
+        "Flutter"
+      ],
+      "companions": [
+        "references/motion.md"
+      ],
+      "complementary_skills": [
+        "interface-evidence"
+      ]
     },
     "heydamir/unslop|skills/unslop/SKILL.md": {
       "description": "Review interface composition for generic patterns, competing emphasis and weak product hierarchy.",
@@ -313,6 +425,132 @@
       "complementary_skills": [
         "reliable-api-review",
         "data-consistency-review"
+      ]
+    },
+    "51bodila/101-percent-of-astra-6.3|skills/astra-persistent-mode/SKILL.md": {
+      "description": "Decide whether a long-running task with a verifiable check suits Codex/OpenAI Persistent mode and draft its brief with scope limits and time budget.",
+      "disciplines": [
+        "agent",
+        "workflow",
+        "long-running"
+      ],
+      "task_triggers": [
+        "persistent mode",
+        "long-running autonomous task",
+        "/goal brief"
+      ],
+      "frameworks": [
+        "Codex CLI 0.178.0+",
+        "ChatGPT desktop app",
+        "OpenAI Responses API beta"
+      ],
+      "companions": [
+        "references/fit.md",
+        "references/start.md",
+        "references/brief.md"
+      ],
+      "prerequisites": [
+        "Codex CLI 0.178.0+ (/goal, /persistent), ChatGPT desktop Persistent mode, or OpenAI Responses API beta.",
+        "A verifier that can fail (test, constraint check or measurable metric).",
+        "Explicit user approval for increased token consumption and strict scope limits."
+      ],
+      "complementary_skills": [
+        "astra-task-brief",
+        "astra-verify-done"
+      ]
+    },
+    "51bodila/101-percent-of-astra-6.3|skills/astra-overnight/SKILL.md": {
+      "description": "Run a bounded overnight optimization loop targeting one numeric metric with one commit per try and automatic revert on regression.",
+      "disciplines": [
+        "optimization",
+        "experiments",
+        "workflow"
+      ],
+      "task_triggers": [
+        "overnight loop",
+        "autoresearch",
+        "metric optimization loop"
+      ],
+      "frameworks": [
+        "Git",
+        "Codex CLI 0.178.0+ /goal token budget recommended"
+      ],
+      "companions": [
+        "references/setup.md",
+        "references/morning.md",
+        "references/karpathy.md"
+      ],
+      "prerequisites": [
+        "A single deterministic metric command and read-only evaluator/tests.",
+        "Dedicated fresh branch, clean working tree and explicit time/token budget approval.",
+        "No production data, real money, new dependencies or unapproved network calls."
+      ],
+      "complementary_skills": [
+        "astra-task-brief",
+        "astra-verify-done"
+      ]
+    },
+    "51bodila/101-percent-of-astra-6.3|skills/astra-evals/SKILL.md": {
+      "description": "Test whether an AGENTS.md rule or Skill helps by replaying tasks with and without the change and running should-trigger and should-not-trigger prompt sets.",
+      "disciplines": [
+        "agent",
+        "evals",
+        "testing",
+        "prompts"
+      ],
+      "task_triggers": [
+        "agent instruction evaluation",
+        "skill evals",
+        "rule replay testing",
+        "should_trigger test"
+      ],
+      "frameworks": [
+        "Codex CLI (`codex exec --json`)"
+      ],
+      "companions": [
+        "references/replay.md",
+        "references/skill-evals.md",
+        "references/descriptions.md",
+        "references/local-tests.md",
+        "references/sources.md"
+      ],
+      "prerequisites": [
+        "Isolated git worktree or temporary clone (never the active working checkout).",
+        "Codex CLI supporting `codex exec --worktree --sandbox workspace-write --json` for automated JSONL scoring.",
+        "Approval for multi-run token usage when replaying baseline vs modified rules."
+      ],
+      "complementary_skills": [
+        "agent-feature-review",
+        "astra-tune-instructions"
+      ]
+    },
+    "51bodila/101-percent-of-astra-6.3|skills/astra-pick-effort/SKILL.md": {
+      "description": "Guidance for choosing between GPT-6.2 Sol and GPT-6.3 Astra, reasoning effort levels and Fast speed pricing.",
+      "disciplines": [
+        "agent",
+        "cost",
+        "workflow"
+      ],
+      "task_triggers": [
+        "model selection",
+        "reasoning effort",
+        "GPT-6.3 Astra effort",
+        "codex profile"
+      ],
+      "frameworks": [
+        "OpenAI GPT-6.3 Astra",
+        "OpenAI GPT-6.2 Sol",
+        "Codex CLI 0.134.0+"
+      ],
+      "companions": [
+        "references/quotes.md"
+      ],
+      "prerequisites": [
+        "Reference-only OpenAI/Codex model and pricing guidance; verify current pricing and availability before relying on specific figures."
+      ],
+      "complementary_skills": [
+        "astra-task-brief",
+        "agent-feature-review"
       ]
     }
   }

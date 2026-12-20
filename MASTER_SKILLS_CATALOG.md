@@ -1,6 +1,6 @@
 # Master Skills catalog
 
-11 installable packages and 299 pinned upstream entries across 34 repositories.
+23 installable packages and 315 pinned upstream entries across 35 repositories.
 
 [Task routes](SKILL_ROUTING.md) · [Structured inventory](SKILLS_MANIFEST.json) · [CSV](SKILLS_MANIFEST.csv)
 
@@ -9,6 +9,18 @@ Select a task and open the exact instruction link. The manifest lists companion 
 | Skill | Status | Topics |
 | --- | --- | --- |
 | [agent-feature-review](skills/agent-feature-review/SKILL.md) | active | agent, ai, ml, security, verification |
+| [astra-code-review](skills/astra-code-review/SKILL.md) | active | code-review, testing, quality, workflow |
+| [astra-motion](skills/astra-motion/SKILL.md) | active | design, motion, verification, accessibility |
+| [astra-refactor](skills/astra-refactor/SKILL.md) | active | refactoring, migration, testing, workflow |
+| [astra-retro](skills/astra-retro/SKILL.md) | active | agent, maintenance, workflow |
+| [astra-security](skills/astra-security/SKILL.md) | active | security, threat-model, mcp, workflow |
+| [astra-spec-first](skills/astra-spec-first/SKILL.md) | active | planning, architecture, design, workflow |
+| [astra-subagents](skills/astra-subagents/SKILL.md) | active | agent, orchestration, workflow |
+| [astra-task-brief](skills/astra-task-brief/SKILL.md) | active | planning, workflow, verification |
+| [astra-tune-instructions](skills/astra-tune-instructions/SKILL.md) | active | agent, prompts, maintenance, workflow |
+| [astra-ui](skills/astra-ui/SKILL.md) | active | design, ui, verification, accessibility |
+| [astra-verify-done](skills/astra-verify-done/SKILL.md) | active | verification, testing, qa, workflow |
+| [astra-wiki](skills/astra-wiki/SKILL.md) | active | documentation, continuity, workflow |
 | [better-colors](skills/better-colors/SKILL.md) | active | design, accessibility |
 | [better-layout](skills/better-layout/SKILL.md) | active | design, layout, accessibility |
 | [better-typography](skills/better-typography/SKILL.md) | active | design, typography, accessibility |
@@ -47,6 +59,10 @@ Select a task and open the exact instruction link. The manifest lists companion 
 | [asap](https://raw.githubusercontent.com/blixvip/skills/862e0411fc99f56e96d11f37f1c91c53541f4a85/asap/SKILL.md) | rejected | asap |
 | [ask-sonner](https://raw.githubusercontent.com/emilkowalski/skills/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/ask-sonner/SKILL.md) | reference-only | ask-sonner, ask, sonner |
 | [aspnet-core](https://raw.githubusercontent.com/openai/skills/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/aspnet-core/SKILL.md) | conditional | aspnet-core, aspnet, core |
+| [astra-evals](https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-evals/SKILL.md) | conditional | agent, evals, testing, prompts |
+| [astra-overnight](https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-overnight/SKILL.md) | conditional | optimization, experiments, workflow |
+| [astra-persistent-mode](https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-persistent-mode/SKILL.md) | conditional | agent, workflow, long-running |
+| [astra-pick-effort](https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-pick-effort/SKILL.md) | reference-only | agent, cost, workflow |
 | [audit-context-building](https://raw.githubusercontent.com/trailofbits/skills/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/audit-context-building/skills/audit-context-building/SKILL.md) | reference-only | audit-context-building, audit, context |
 | [auth-implementation-patterns](https://raw.githubusercontent.com/wshobson/agents/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/developer-essentials/skills/auth-implementation-patterns/SKILL.md) | reference-only | auth-implementation-patterns, auth, implementation |
 | [backbefore](https://raw.githubusercontent.com/blixvip/skills/862e0411fc99f56e96d11f37f1c91c53541f4a85/backbefore/SKILL.md) | reference-only | backbefore |

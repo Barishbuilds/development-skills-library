@@ -2492,6 +2492,149 @@
       "source_commit": "af9552b4f24d52c171eac6287b31500965a5b008",
       "url": "https://github.com/thienqo/flutter-skills/blob/af9552b4f24d52c171eac6287b31500965a5b008/skills/flutter-webview/SKILL.md",
       "status": "reference-only"
+    },
+    {
+      "name": "astra-tune-instructions",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-tune-instructions/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-tune-instructions/SKILL.md",
+      "status": "active",
+      "package": "astra-tune-instructions"
+    },
+    {
+      "name": "astra-task-brief",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-task-brief/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-task-brief/SKILL.md",
+      "status": "active",
+      "package": "astra-task-brief"
+    },
+    {
+      "name": "astra-spec-first",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-spec-first/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-spec-first/SKILL.md",
+      "status": "active",
+      "package": "astra-spec-first"
+    },
+    {
+      "name": "astra-verify-done",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-verify-done/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-verify-done/SKILL.md",
+      "status": "active",
+      "package": "astra-verify-done"
+    },
+    {
+      "name": "astra-retro",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-retro/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-retro/SKILL.md",
+      "status": "active",
+      "package": "astra-retro"
+    },
+    {
+      "name": "astra-wiki",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-wiki/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-wiki/SKILL.md",
+      "status": "active",
+      "package": "astra-wiki"
+    },
+    {
+      "name": "astra-subagents",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-subagents/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-subagents/SKILL.md",
+      "status": "active",
+      "package": "astra-subagents"
+    },
+    {
+      "name": "astra-ui",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-ui/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-ui/SKILL.md",
+      "status": "active",
+      "package": "astra-ui"
+    },
+    {
+      "name": "astra-motion",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-motion/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-motion/SKILL.md",
+      "status": "active",
+      "package": "astra-motion"
+    },
+    {
+      "name": "astra-refactor",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-refactor/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-refactor/SKILL.md",
+      "status": "active",
+      "package": "astra-refactor"
+    },
+    {
+      "name": "astra-code-review",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-code-review/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-code-review/SKILL.md",
+      "status": "active",
+      "package": "astra-code-review"
+    },
+    {
+      "name": "astra-security",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-security/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-security/SKILL.md",
+      "status": "active",
+      "package": "astra-security"
+    },
+    {
+      "name": "astra-persistent-mode",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-persistent-mode/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-persistent-mode/SKILL.md",
+      "status": "conditional",
+      "requirements": "Requires Codex CLI 0.178.0+ /goal or /persistent, desktop app Persistent mode, or Responses API beta deadline parameter, plus a verifiable self-check and explicit budget approval. Not available in Antigravity or generic clients."
+    },
+    {
+      "name": "astra-overnight",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-overnight/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-overnight/SKILL.md",
+      "status": "conditional",
+      "requirements": "Autonomous multi-commit optimization loop using a dedicated branch, untracked results.tsv, git reset --keep for discards, and Codex /goal token budget controls. Requires explicit authorization, clean tree and read-only evaluator."
+    },
+    {
+      "name": "astra-evals",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-evals/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-evals/SKILL.md",
+      "status": "conditional",
+      "requirements": "Automated replay and trigger evaluation instructions depend on Codex CLI (`codex exec --worktree --sandbox workspace-write --json`) and consume multiple run budgets. Review and run only in isolated worktrees or clones."
+    },
+    {
+      "name": "astra-pick-effort",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-pick-effort/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-pick-effort/SKILL.md",
+      "status": "reference-only"
     }
   ]
 }

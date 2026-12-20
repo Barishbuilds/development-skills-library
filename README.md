@@ -6,7 +6,7 @@ A curated library of skills, practical instructions and expert workflows for **L
 
 You don't need to be a developer to use it. Start with a task, find a relevant skill and share its instructions with your AI.
 
-**11 ready-to-install skill packages · 299 indexed upstream entries · 34 source repositories**
+**23 ready-to-install skill packages · 315 indexed upstream entries · 35 source repositories**
 
 [Explore all skills](MASTER_SKILLS_CATALOG.md) · [Start with a chat assistant](#quick-start-no-coding-required) · [Install skills for agents](#for-ai-agents-and-coding-assistants)
 
@@ -76,8 +76,8 @@ If you regularly work on the same project, keep the relevant instructions alongs
 
 There are two parts to this library:
 
-- **11 bundled skills:** Complete packages available in this repository, with instructions, companion files and license evidence. Five are sourced from upstream projects and six are original packages.
-- **299 upstream entries:** A curated index across 34 repositories, linked to exact source revisions. These are not 299 locally bundled or ready-to-install packages.
+- **23 bundled skills:** Complete packages available in this repository, with instructions, companion files and license evidence. Seventeen are sourced from upstream projects (five from Better Interface and Humbleteam Design Review, plus twelve MIT-licensed workflow skills from Astra 6.3) and six are original packages.
+- **315 upstream entries:** A curated index across 35 repositories, linked to exact source revisions. These are not 315 locally bundled or ready-to-install packages.
 
 ### Ready-to-use bundled skills
 
@@ -96,6 +96,18 @@ These are a good starting point when you want to open a complete skill directly.
 | [Reliable API Review](skills/reliable-api-review/SKILL.md) | Improve how software handles authorization, errors, retries and duplicate requests |
 | [Data Consistency Review](skills/data-consistency-review/SKILL.md) | Protect data during updates, synchronization and migrations |
 | [Skill Library Maintenance](skills/skill-library-maintenance/SKILL.md) | Review changes, sources, licenses and skill releases |
+| [Astra Task Brief](skills/astra-task-brief/SKILL.md) | Turn a rough request into a clear brief with Goal, Context, Constraints, Done when and a proof command |
+| [Astra Spec First](skills/astra-spec-first/SKILL.md) | Plan larger features with a short spec and HTML mockup before writing code |
+| [Astra UI](skills/astra-ui/SKILL.md) | Build UI matching an accepted concept and check desktop and mobile renders |
+| [Astra Motion](skills/astra-motion/SKILL.md) | Plan web animation or short video and inspect key frames and reduced motion |
+| [Astra Refactor](skills/astra-refactor/SKILL.md) | Refactor or migrate code one theme per pass with regression checks |
+| [Astra Code Review](skills/astra-code-review/SKILL.md) | Write invariant-based review rules with safe paths and review diffs |
+| [Astra Security](skills/astra-security/SKILL.md) | Draft `SECURITY.md` and a threat model, review code and evaluate opt-in sandbox rules |
+| [Astra Verify Done](skills/astra-verify-done/SKILL.md) | Run real proof commands, check Done when, review the diff and note gaps |
+| [Astra Subagents](skills/astra-subagents/SKILL.md) | Plan bounded parallel work across subagents with one writer per file |
+| [Astra Wiki](skills/astra-wiki/SKILL.md) | Keep a concise `docs/wiki` so future sessions start with prior project context |
+| [Astra Tune Instructions](skills/astra-tune-instructions/SKILL.md) | Audit and trim legacy `AGENTS.md` and prompt files with backups and diffs |
+| [Astra Retro](skills/astra-retro/SKILL.md) | Prevent repeated agent mistakes with one concrete `AGENTS.md` line |
 
 ### More skills from the upstream catalog
 
@@ -111,8 +123,9 @@ Search the [full catalog](MASTER_SKILLS_CATALOG.md) for the names below. These e
 | Product and experience design | `design-thinking`, `ux-research`, `ux-strategy`, `journey-mapping`, `accessibility-audit` |
 | Engineering and quality | `debugging-strategies`, `code-review-excellence`, `api-design-principles`, `test-audit` |
 | Security and reliability | `security-best-practices`, `security-threat-model`, `auth-implementation-patterns`, `supply-chain-risk-auditor` |
+| Codex-specific Astra references | `astra-persistent-mode`, `astra-overnight`, `astra-evals` (`conditional`), `astra-pick-effort` (`reference-only`) |
 
-Some catalog entries are conditional. Check their status, dependencies and licenses before using them.
+Some catalog entries are conditional. Check their status, dependencies and licenses before using them. This library does **not** automatically install upstream `AGENTS.md` blocks, Codex model profiles (`astra.config.toml`) or third-party installers.
 
 <details>
 <summary>What do the catalog statuses mean?</summary>
@@ -150,7 +163,8 @@ The installer uses Python's standard library and copies only selected bundled pa
 
 | Client | How to use it |
 | --- | --- |
-| Codex | Selective installer with Codex discovery paths |
+| Codex | Selective installer with Codex discovery paths (`~/.agents/skills`) |
+| Antigravity | Reads complete `SKILL.md` folders from `~/.agents/skills` (shared directory; avoid duplicate installs) |
 | Claude Code | Selective installer with Claude Code discovery paths |
 | Cursor | Selective installer with Cursor discovery paths |
 | Other Agent Skills clients | Use an explicit destination matching the client's documentation |
@@ -170,6 +184,8 @@ The library also supports software design, architecture, debugging, security, da
 | --- | --- |
 | Improve an interface | [Better Typography](skills/better-typography/SKILL.md), [Better Layout](skills/better-layout/SKILL.md) |
 | Review an API or authentication flow | [Reliable API Review](skills/reliable-api-review/SKILL.md) |
+| Plan a big build or refactor safely | [Astra Spec First](skills/astra-spec-first/SKILL.md), [Astra Refactor](skills/astra-refactor/SKILL.md) |
+| Review code, security or final verification | [Astra Code Review](skills/astra-code-review/SKILL.md), [Astra Security](skills/astra-security/SKILL.md), [Astra Verify Done](skills/astra-verify-done/SKILL.md) |
 | Protect data and synchronization | [Data Consistency Review](skills/data-consistency-review/SKILL.md) |
 | Evaluate an AI-powered feature | [Agent Feature Review](skills/agent-feature-review/SKILL.md) |
 | Choose the right engineering guidance | [Task routing](SKILL_ROUTING.md) |

@@ -1,12 +1,12 @@
 # Skills catalog
 
-Release 0.1.1 · 11 installable packages · 299 upstream entries across 34 repositories.
+Release 0.2.0 · 23 installable packages · 315 upstream entries across 35 repositories.
 
 | Status | Count | Meaning |
 | --- | ---: | --- |
-| active | 11 | Reviewed package included in this release |
-| reference-only | 183 | Pinned upstream documentation for selective research |
-| conditional | 78 | Upstream source requires setup, access or runtime review |
+| active | 23 | Reviewed package included in this release |
+| reference-only | 184 | Pinned upstream documentation for selective research |
+| conditional | 81 | Upstream source requires setup, access or runtime review |
 | staged | 17 | Candidate tracked for additional review |
 | rejected | 16 | Evaluated and excluded from installation |
 
@@ -17,6 +17,18 @@ Release 0.1.1 · 11 installable packages · 299 upstream entries across 34 repos
 | Skill | Topics | Use |
 | --- | --- | --- |
 | [agent-feature-review](../skills/agent-feature-review/SKILL.md) | agent, ai, ml, security, verification | Review AI and agent features using representative evaluations, explicit tool authority, privacy boundaries and predictable fallbacks. |
+| [astra-code-review](../skills/astra-code-review/SKILL.md) | code-review, testing, quality, workflow | Create concise invariant-based code review rules with safe paths, validate them on three changes, and report prioritized findings with file and line evidence. |
+| [astra-motion](../skills/astra-motion/SKILL.md) | design, motion, verification, accessibility | Plan web animation, canvas/WebGL scenes or short videos, build a static frame first, and verify key frames, timing and reduced motion. |
+| [astra-refactor](../skills/astra-refactor/SKILL.md) | refactoring, migration, testing, workflow | Refactor or migrate code safely with one theme per pass, explicit current behavior, a smallest before/after check, and removal of old paths by default. |
+| [astra-retro](../skills/astra-retro/SKILL.md) | agent, maintenance, workflow | Run a short retrospective after a repeated agent mistake and propose one concrete line for AGENTS.md with backup and diff. |
+| [astra-security](../skills/astra-security/SKILL.md) | security, threat-model, mcp, workflow | Draft SECURITY.md and a threat model, run a scoped security review, and document opt-in secret denial, MCP sandboxing and approval rules. |
+| [astra-spec-first](../skills/astra-spec-first/SKILL.md) | planning, architecture, design, workflow | Plan a larger build before writing code by interviewing for requirements, writing a short spec or PLANS.md, mocking up UI as HTML, and building piece by piece. |
+| [astra-subagents](../skills/astra-subagents/SKILL.md) | agent, orchestration, workflow | Plan bounded parallel work across subagents with one brief per agent, one writer per file, optional worktrees, and evidence-based merging. |
+| [astra-task-brief](../skills/astra-task-brief/SKILL.md) | planning, workflow, verification | Turn a rough request into a structured brief with Goal, Context, Constraints, Done when, a proof command and blocker rules. |
+| [astra-tune-instructions](../skills/astra-tune-instructions/SKILL.md) | agent, prompts, maintenance, workflow | Audit and trim AGENTS.md, custom instructions and prompts one group of rules at a time, with backups and a diff. |
+| [astra-ui](../skills/astra-ui/SKILL.md) | design, ui, verification, accessibility | Build UI from an accepted visual concept and compact design system, then verify desktop and mobile renders with a fidelity ledger. |
+| [astra-verify-done](../skills/astra-verify-done/SKILL.md) | verification, testing, qa, workflow | Run a final verification pass against Done when using the real proof command, diff review and an honest coverage note. |
+| [astra-wiki](../skills/astra-wiki/SKILL.md) | documentation, continuity, workflow | Maintain a short repository wiki in docs/wiki (index.md, log.md and topic pages) so new sessions start with prior project context. |
 | [better-colors](../skills/better-colors/SKILL.md) | design, accessibility | Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast. |
 | [better-layout](../skills/better-layout/SKILL.md) | design, layout, accessibility | Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored. |
 | [better-typography](../skills/better-typography/SKILL.md) | design, typography, accessibility | Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation. |
@@ -62,6 +74,10 @@ These entries point to original public sources. A listing does not grant redistr
 | [asap](https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/asap/SKILL.md) | blixvip/skills | rejected |
 | [ask-sonner](https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/ask-sonner/SKILL.md) | emilkowalski/skills | reference-only |
 | [aspnet-core](https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/aspnet-core/SKILL.md) | openai/skills | conditional |
+| [astra-evals](https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-evals/SKILL.md) | 51bodila/101-percent-of-astra-6.3 | conditional |
+| [astra-overnight](https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-overnight/SKILL.md) | 51bodila/101-percent-of-astra-6.3 | conditional |
+| [astra-persistent-mode](https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-persistent-mode/SKILL.md) | 51bodila/101-percent-of-astra-6.3 | conditional |
+| [astra-pick-effort](https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-pick-effort/SKILL.md) | 51bodila/101-percent-of-astra-6.3 | reference-only |
 | [audit-context-building](https://github.com/trailofbits/skills/blob/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/audit-context-building/skills/audit-context-building/SKILL.md) | trailofbits/skills | reference-only |
 | [auth-implementation-patterns](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/developer-essentials/skills/auth-implementation-patterns/SKILL.md) | wshobson/agents | reference-only |
 | [backbefore](https://github.com/blixvip/skills/blob/862e0411fc99f56e96d11f37f1c91c53541f4a85/backbefore/SKILL.md) | blixvip/skills | reference-only |

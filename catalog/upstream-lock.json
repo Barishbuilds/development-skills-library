@@ -2,48 +2,8 @@
   "schema": 1,
   "repositories": [
     {
-      "repo": "heydamir/unslop",
-      "baseline": "3e8d27c9469ea62fd28fff3a03a9c76f47e3d174"
-    },
-    {
-      "repo": "jakubkrehel/skills",
-      "baseline": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4"
-    },
-    {
-      "repo": "mobbin/skills",
-      "baseline": "29833bd81a9d40dc35b95f5a591b4561787f040a"
-    },
-    {
-      "repo": "firebase/agent-skills",
-      "baseline": "0127caacd0ccb64873d7fa3b7736cc1642036920"
-    },
-    {
-      "repo": "trailofbits/skills",
-      "baseline": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
-    },
-    {
-      "repo": "wshobson/agents",
-      "baseline": "31c8c6b062bfdd68486c5af0792d050ea0157213"
-    },
-    {
-      "repo": "mblode/agent-skills",
-      "baseline": "6e591042c56b80dab013822d4d17f4cb0d143dcc"
-    },
-    {
-      "repo": "muris11/anti-ai-slop",
-      "baseline": "5768372bf3272c7d59c354cec3a16f5c39d036bc"
-    },
-    {
-      "repo": "wensity/skills",
-      "baseline": "ec90193fb5d7aeb84288a2c552ddd64388dcff58"
-    },
-    {
-      "repo": "nutlope/hallmark",
-      "baseline": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92"
-    },
-    {
-      "repo": "google/skills",
-      "baseline": "16ffb6b07b9941babac682eb7496fb56832066b8"
+      "repo": "51bodila/101-percent-of-astra-6.3",
+      "baseline": "9a169a78d07850f09da5a276dd472f3ea27cb02a"
     },
     {
       "repo": "anthropics/skills",
@@ -78,6 +38,10 @@
       "baseline": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
     },
     {
+      "repo": "firebase/agent-skills",
+      "baseline": "0127caacd0ccb64873d7fa3b7736cc1642036920"
+    },
+    {
       "repo": "flutter/agent-plugins",
       "baseline": "ff6d472ee66dbed566c4500edee460c94fde0a02"
     },
@@ -86,8 +50,16 @@
       "baseline": "39e9ba2941c68c8ec50c00543680137ff5bf2bea"
     },
     {
+      "repo": "google/skills",
+      "baseline": "16ffb6b07b9941babac682eb7496fb56832066b8"
+    },
+    {
       "repo": "h3nryprod01/design-taste",
       "baseline": "3218793173ba67d88840296a45b0aec189d0a224"
+    },
+    {
+      "repo": "heydamir/unslop",
+      "baseline": "3e8d27c9469ea62fd28fff3a03a9c76f47e3d174"
     },
     {
       "repo": "humbleteam/design-review",
@@ -96,6 +68,10 @@
     {
       "repo": "humbleteam/humbleteam",
       "baseline": "07bb5ce2127a25bba8a19247130a1ee6a7782f33"
+    },
+    {
+      "repo": "jakubkrehel/skills",
+      "baseline": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4"
     },
     {
       "repo": "kylezantos/design-motion-principles",
@@ -114,12 +90,28 @@
       "baseline": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305"
     },
     {
+      "repo": "mblode/agent-skills",
+      "baseline": "6e591042c56b80dab013822d4d17f4cb0d143dcc"
+    },
+    {
+      "repo": "mobbin/skills",
+      "baseline": "29833bd81a9d40dc35b95f5a591b4561787f040a"
+    },
+    {
+      "repo": "muris11/anti-ai-slop",
+      "baseline": "5768372bf3272c7d59c354cec3a16f5c39d036bc"
+    },
+    {
       "repo": "musabekisakov-imj/flutter-design-engineer",
       "baseline": "9355c1ab90ed870250fb3ba979321456ff7addda"
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "baseline": "8dcc92c1970fa40d204dcdcce42bda9862371501"
+    },
+    {
+      "repo": "nutlope/hallmark",
+      "baseline": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92"
     },
     {
       "repo": "openai/skills",
@@ -136,6 +128,18 @@
     {
       "repo": "thienqo/flutter-skills",
       "baseline": "af9552b4f24d52c171eac6287b31500965a5b008"
+    },
+    {
+      "repo": "trailofbits/skills",
+      "baseline": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
+    },
+    {
+      "repo": "wensity/skills",
+      "baseline": "ec90193fb5d7aeb84288a2c552ddd64388dcff58"
+    },
+    {
+      "repo": "wshobson/agents",
+      "baseline": "31c8c6b062bfdd68486c5af0792d050ea0157213"
     }
   ]
 }

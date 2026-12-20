@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.2.0",
   "packages": [
     {
       "package": "better-layout",
@@ -409,6 +409,561 @@
         {
           "path": "skills/skill-library-maintenance/references/checklist.md",
           "sha256": "8ed4fb68540459bc5db8f895c0c965244e736cb41295d5f063b16212c497a643",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "astra-tune-instructions",
+      "spdx": "MIT",
+      "license_path": "skills/astra-tune-instructions/LICENSE",
+      "notice_sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+      "provenance": {
+        "repo": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "entry": "skills/astra-tune-instructions/SKILL.md",
+        "copyright": "2026 51bodila",
+        "notes": "Complete skill folder copied verbatim (LF normalized) from upstream commit plus upstream repository MIT notice. Optional Codex-specific commands and profiles remain opt-in; no global config.toml or AGENTS.md block is auto-applied."
+      },
+      "files": [
+        {
+          "path": "skills/astra-tune-instructions/LICENSE",
+          "sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-tune-instructions/SKILL.md",
+          "sha256": "e41f76f30dd8067168f4f5753e39e826951cde0ea30f46aa4ee55405cb34d936",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-tune-instructions/agents/openai.yaml",
+          "sha256": "e7930860bb868f23f75c53d42ce6cc24ba322270bfcf15ae9de468ecce82271d",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-tune-instructions/references/evals.md",
+          "sha256": "a1f7ad12fc50af7e0de035c243d8482e0cd60704a01f4f03c8df660f6aa18c2b",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-tune-instructions/references/procedure.md",
+          "sha256": "4e286f1c658eedc9bedde5fb5f8257a82b47bca777af170973313681ab75340b",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "astra-task-brief",
+      "spdx": "MIT",
+      "license_path": "skills/astra-task-brief/LICENSE",
+      "notice_sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+      "provenance": {
+        "repo": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "entry": "skills/astra-task-brief/SKILL.md",
+        "copyright": "2026 51bodila",
+        "notes": "Complete skill folder copied verbatim (LF normalized) from upstream commit plus upstream repository MIT notice. Optional Codex-specific commands and profiles remain opt-in; no global config.toml or AGENTS.md block is auto-applied."
+      },
+      "files": [
+        {
+          "path": "skills/astra-task-brief/LICENSE",
+          "sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-task-brief/SKILL.md",
+          "sha256": "4d8d0726ef6447f13e36b7a589ecd71f2b012e7d5214f1582d856010d2fa540f",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-task-brief/agents/openai.yaml",
+          "sha256": "8db03147e05cfa821da72567e7c00df55753539639b998157d565897413cc55b",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-task-brief/references/notes.md",
+          "sha256": "e4b356ec6e189c6f85de9223af75d19196e3f6ec5150454c3c0804f43fb35ff4",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-task-brief/references/procedure.md",
+          "sha256": "b0b3f6e7ac9f355e7af08bc6497d82bc8c7c0cac5cd62d110c470b3eaa1d3d3d",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-task-brief/references/template.md",
+          "sha256": "0154ec62d6bcbad439875f954483559cb3279b981ba1e50851d4364c4b309a47",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "astra-spec-first",
+      "spdx": "MIT",
+      "license_path": "skills/astra-spec-first/LICENSE",
+      "notice_sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+      "provenance": {
+        "repo": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "entry": "skills/astra-spec-first/SKILL.md",
+        "copyright": "2026 51bodila",
+        "notes": "Complete skill folder copied verbatim (LF normalized) from upstream commit plus upstream repository MIT notice. Optional Codex-specific commands and profiles remain opt-in; no global config.toml or AGENTS.md block is auto-applied."
+      },
+      "files": [
+        {
+          "path": "skills/astra-spec-first/LICENSE",
+          "sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-spec-first/SKILL.md",
+          "sha256": "b11752135a6cce325fff54d3422e281111db684dfee097c941b38a350489cdf7",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-spec-first/agents/openai.yaml",
+          "sha256": "6172212e7941e806cfe4ec74a3efa6a6c959f3441772e201df18112c1d83d046",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-spec-first/references/interview.md",
+          "sha256": "4cb4c558de2f06d8d3a27faacbf71764ef88b7436b313d923a4803c2720cae28",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-spec-first/references/sources.md",
+          "sha256": "ddd6d74cc25a6f25467d5ad62b1750b96d7a68ca3a91fc9cacb674456a14e461",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-spec-first/references/spec.md",
+          "sha256": "fff5eeb15198c67e269d05c1c2aa7f6254b3fecb1c474f1f1fcfd3e6804ceca9",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "astra-verify-done",
+      "spdx": "MIT",
+      "license_path": "skills/astra-verify-done/LICENSE",
+      "notice_sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+      "provenance": {
+        "repo": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "entry": "skills/astra-verify-done/SKILL.md",
+        "copyright": "2026 51bodila",
+        "notes": "Complete skill folder copied verbatim (LF normalized) from upstream commit plus upstream repository MIT notice. Optional Codex-specific commands and profiles remain opt-in; no global config.toml or AGENTS.md block is auto-applied."
+      },
+      "files": [
+        {
+          "path": "skills/astra-verify-done/LICENSE",
+          "sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-verify-done/SKILL.md",
+          "sha256": "c2e844d4ecc498bcdf8630e94a4f0acee13ee98b25dfcd4c5d5544b062cbb673",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-verify-done/agents/openai.yaml",
+          "sha256": "43475c69c0202b912fa00b94685ed17e1056cf82e73b9aedecaf52159303790d",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-verify-done/references/edge-cases.md",
+          "sha256": "591c7f0a44405ec837a116458f44ad41b8c9a72866c36d6cee6dd555ae0251f2",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-verify-done/references/quotes.md",
+          "sha256": "e214fa7c7f99fa34424cfbe90dc1dcf757cb6c36593e022982bfb671e3dbef33",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "astra-retro",
+      "spdx": "MIT",
+      "license_path": "skills/astra-retro/LICENSE",
+      "notice_sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+      "provenance": {
+        "repo": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "entry": "skills/astra-retro/SKILL.md",
+        "copyright": "2026 51bodila",
+        "notes": "Complete skill folder copied verbatim (LF normalized) from upstream commit plus upstream repository MIT notice. Optional Codex-specific commands and profiles remain opt-in; no global config.toml or AGENTS.md block is auto-applied."
+      },
+      "files": [
+        {
+          "path": "skills/astra-retro/LICENSE",
+          "sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-retro/SKILL.md",
+          "sha256": "6199a40236796c7a9748ca6a2a071272531f65e15d2a9751725989d110e11c51",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-retro/agents/openai.yaml",
+          "sha256": "cbe75ccf4bffe41aa2da59a16ddc253abe9adaa51012df46156b083b1636160d",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-retro/references/edge-cases.md",
+          "sha256": "79b52ffe5dd109cb233c1fbf1f7f0b71cf6754d0a91aaedf6f97f42a5f2f0b3d",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-retro/references/quotes.md",
+          "sha256": "844c71281dd6432fc9810bdfdbd7293eebbea34148e87c4566e1c54e9a80953a",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "astra-wiki",
+      "spdx": "MIT",
+      "license_path": "skills/astra-wiki/LICENSE",
+      "notice_sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+      "provenance": {
+        "repo": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "entry": "skills/astra-wiki/SKILL.md",
+        "copyright": "2026 51bodila",
+        "notes": "Complete skill folder copied verbatim (LF normalized) from upstream commit plus upstream repository MIT notice. Optional Codex-specific commands and profiles remain opt-in; no global config.toml or AGENTS.md block is auto-applied."
+      },
+      "files": [
+        {
+          "path": "skills/astra-wiki/LICENSE",
+          "sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-wiki/SKILL.md",
+          "sha256": "3c77d4cd9bf380120d3cb36de46e735d11d6799675bad6849387aa0cda409e72",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-wiki/agents/openai.yaml",
+          "sha256": "d54ead1291ee8103159c9da9e0f5032b02ee096ce90377be4d3f17048c949f4d",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-wiki/references/lint.md",
+          "sha256": "7efd72cc7458d6b7799ae33054ef0a8d4d52e611bc11f409a6910f7b45616259",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-wiki/references/query.md",
+          "sha256": "7556c68ee03d6bad1770f06fca4a4d3cccde4841469c63643657c58e65213e1a",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-wiki/references/setup.md",
+          "sha256": "f410e5c2ec4aeeba4427afcd7df1e3832e53dffe54d020df9f3f04f28c267183",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "astra-subagents",
+      "spdx": "MIT",
+      "license_path": "skills/astra-subagents/LICENSE",
+      "notice_sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+      "provenance": {
+        "repo": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "entry": "skills/astra-subagents/SKILL.md",
+        "copyright": "2026 51bodila",
+        "notes": "Complete skill folder copied verbatim (LF normalized) from upstream commit plus upstream repository MIT notice. Optional Codex-specific commands and profiles remain opt-in; no global config.toml or AGENTS.md block is auto-applied."
+      },
+      "files": [
+        {
+          "path": "skills/astra-subagents/LICENSE",
+          "sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-subagents/SKILL.md",
+          "sha256": "e7b7263ebf1491a9c1d1deed37f60640f061b2fbad3a5f795e9f9fc47a3d6b36",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-subagents/agents/openai.yaml",
+          "sha256": "a64ce2541163caa3b2464157aa1ba9b47bbd3fa06d18a7c0f05b974cba58934e",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-subagents/references/asking.md",
+          "sha256": "fa5305b2e10390ec96942a498b8816ebf8d1bdc5d29152e1f2492d5deffa21f3",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-subagents/references/brief.md",
+          "sha256": "006ba898f8ecc3438a3c3ab769860cdeb1ad7595eb65d6452cf6516377b8584c",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-subagents/references/setup.md",
+          "sha256": "5805f35b8573ad43826ea426193639c67c69f61beed229b556ea83f75e28ce59",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-subagents/references/sources.md",
+          "sha256": "5284917b0e943fb45c576e3c5b1629362c7bcaf22f3182021116285381f81409",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-subagents/references/worktrees.md",
+          "sha256": "d33ac11e5f3c4d203986cd4dd4b0fc8ad1e0617b5479639d52d0f9a7306eba6f",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "astra-ui",
+      "spdx": "MIT",
+      "license_path": "skills/astra-ui/LICENSE",
+      "notice_sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+      "provenance": {
+        "repo": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "entry": "skills/astra-ui/SKILL.md",
+        "copyright": "2026 51bodila",
+        "notes": "Complete skill folder copied verbatim (LF normalized) from upstream commit plus upstream repository MIT notice. Optional Codex-specific commands and profiles remain opt-in; no global config.toml or AGENTS.md block is auto-applied."
+      },
+      "files": [
+        {
+          "path": "skills/astra-ui/LICENSE",
+          "sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-ui/SKILL.md",
+          "sha256": "8ef544f4bc0143a28d56d2ab864f31c6b57937937c1e6eb351f711bff944fab2",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-ui/agents/openai.yaml",
+          "sha256": "75ed7b8cd4fad056ca02e9b2e0c01ae2ba3515c3f91b2ef79565ad326ec6136f",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-ui/references/build.md",
+          "sha256": "04f1d6166af351a72393cebad3d216a961b16f9afce9d742f799eb00d7e6fda9",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-ui/references/check.md",
+          "sha256": "025744c72819b482c7b223d06830c6aa0e2e6212b307848a4b8f1aeb1e123025",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-ui/references/design.md",
+          "sha256": "e79156363e9701a852b679f98d3f3f0f244b8b96d98f9261fc71ac6a43b82284",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-ui/references/sources.md",
+          "sha256": "e96dfadb9c77145684efe677970d55614f74221b4803fee8a4725bffb1ed16ad",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "astra-motion",
+      "spdx": "MIT",
+      "license_path": "skills/astra-motion/LICENSE",
+      "notice_sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+      "provenance": {
+        "repo": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "entry": "skills/astra-motion/SKILL.md",
+        "copyright": "2026 51bodila",
+        "notes": "Complete skill folder copied verbatim (LF normalized) from upstream commit plus upstream repository MIT notice. Optional Codex-specific commands and profiles remain opt-in; no global config.toml or AGENTS.md block is auto-applied."
+      },
+      "files": [
+        {
+          "path": "skills/astra-motion/LICENSE",
+          "sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-motion/SKILL.md",
+          "sha256": "78fd3a9810e9469840904003e618621ce3bfb385f6a9b809635a522640acce2c",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-motion/agents/openai.yaml",
+          "sha256": "9b7074b2f354530b908af18e9dba5df5d503d710638a09f5a200c2731cf9f39b",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-motion/references/checking.md",
+          "sha256": "32a9f4d8143563fd771221b5eb83972e6feb24bf4dd401cb3628fc3b88917291",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-motion/references/design.md",
+          "sha256": "8f3a37ce6a24511121e5828932a4a394fa413f1043b7e917f99504bf852922b2",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-motion/references/sources.md",
+          "sha256": "bcfa2b53e4e6788bbbcd922768ab0f40f423ee64e83097f216daa0d42610d2b0",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "astra-refactor",
+      "spdx": "MIT",
+      "license_path": "skills/astra-refactor/LICENSE",
+      "notice_sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+      "provenance": {
+        "repo": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "entry": "skills/astra-refactor/SKILL.md",
+        "copyright": "2026 51bodila",
+        "notes": "Complete skill folder copied verbatim (LF normalized) from upstream commit plus upstream repository MIT notice. Optional Codex-specific commands and profiles remain opt-in; no global config.toml or AGENTS.md block is auto-applied."
+      },
+      "files": [
+        {
+          "path": "skills/astra-refactor/LICENSE",
+          "sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-refactor/SKILL.md",
+          "sha256": "86e24c80217cbc062781af8b194c4b1c2489645aaa82fe33e56137805f6afc35",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-refactor/agents/openai.yaml",
+          "sha256": "3964bbf6734a37227a7425ca969581833552c1956c03743d9d80f67b62fe8beb",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-refactor/references/migrations.md",
+          "sha256": "e892bf5e7d083d49f2434bcf96d8ec0b3baeca90e036cf486ccb93391ee5cb4d",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-refactor/references/sources.md",
+          "sha256": "d0acb6c10206fa982e262e3caa69006db87c8a41f58b06bf7b303679f8ddb473",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-refactor/references/tests.md",
+          "sha256": "e2accc7f177ab6dd90257896d804c608172a720b94a39e3618eff817a232dfd2",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "astra-code-review",
+      "spdx": "MIT",
+      "license_path": "skills/astra-code-review/LICENSE",
+      "notice_sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+      "provenance": {
+        "repo": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "entry": "skills/astra-code-review/SKILL.md",
+        "copyright": "2026 51bodila",
+        "notes": "Complete skill folder copied verbatim (LF normalized) from upstream commit plus upstream repository MIT notice. Optional Codex-specific commands and profiles remain opt-in; no global config.toml or AGENTS.md block is auto-applied."
+      },
+      "files": [
+        {
+          "path": "skills/astra-code-review/LICENSE",
+          "sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-code-review/SKILL.md",
+          "sha256": "5bac9d12612717832ee358cefa0e0f4129dbdada47912e9f36d0c172d4d95ce4",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-code-review/agents/openai.yaml",
+          "sha256": "54bb51fe6c82043d2f47b9a61a6de196b547d36bea85f105d1d236e2bc33da4f",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-code-review/references/review.md",
+          "sha256": "8c60258822ef1fc68874f0810b13aea5b84ca42ef1224856be83c5e22997c2fd",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-code-review/references/rules.md",
+          "sha256": "f2f44b382e4ae971a0c69096e01fc089bc837e162c167febfb138716ce26de68",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-code-review/references/scan.md",
+          "sha256": "1fb8a6127f345e05ff27f16c65eefe7097514442d6357ed8a430e48fc44cace3",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-code-review/references/sources.md",
+          "sha256": "ce5c928e2dccfc6f98e1dd60e8873957b881fe7daec4ca2d621c3bdadbf2c433",
+          "spdx": "MIT"
+        }
+      ]
+    },
+    {
+      "package": "astra-security",
+      "spdx": "MIT",
+      "license_path": "skills/astra-security/LICENSE",
+      "notice_sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+      "provenance": {
+        "repo": "51bodila/101-percent-of-astra-6.3",
+        "commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+        "entry": "skills/astra-security/SKILL.md",
+        "copyright": "2026 51bodila",
+        "notes": "Complete skill folder copied verbatim (LF normalized) from upstream commit plus upstream repository MIT notice. Optional Codex-specific commands and profiles remain opt-in; no global config.toml or AGENTS.md block is auto-applied."
+      },
+      "files": [
+        {
+          "path": "skills/astra-security/LICENSE",
+          "sha256": "30aab7948c5d5acf1620e244a697cfc430bec7a345da6476338726232873c4b2",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-security/SKILL.md",
+          "sha256": "f22790960ce9318833bc21828671df66111008d508c68897d0d138efa58ee5c4",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-security/agents/openai.yaml",
+          "sha256": "00333c5d664f159ad350add44a19422ee23ab8bf348c08eb33600a6ef6a14e58",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-security/references/approvals.md",
+          "sha256": "566b7f60b4ef091841ea8d9286536e176d142c07b5195c4e52916ad197135cbe",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-security/references/permissions.md",
+          "sha256": "14d6892ca8fa7d8a57ab8b267d3f536abcc57dcbe03d053b58c989103eb66b7c",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-security/references/review.md",
+          "sha256": "4024abc265e05bae442e032f2874b361ae46f0eadeeeb6b6743ec8eec43ce1c5",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-security/references/sources.md",
+          "sha256": "7cf5b25e7f0f785e45179e828bf6ff6d52995722f1d91ea8bda1c0549a89c420",
+          "spdx": "MIT"
+        },
+        {
+          "path": "skills/astra-security/references/threat-model.md",
+          "sha256": "8d2748712f482d2b457585fd027b76086be7793366eadae803109870180368fd",
           "spdx": "MIT"
         }
       ]

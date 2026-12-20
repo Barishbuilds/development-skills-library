@@ -26,9 +26,9 @@ class DiscoveryTests(unittest.TestCase):
                 prefix = f"https://raw.githubusercontent.com/{source['repository']}/{source['commit']}/"
                 self.assertTrue(row['instruction']['url'].startswith(prefix))
                 self.assertTrue(all(file['url'].startswith(prefix) for file in row['resources']))
-        self.assertEqual(sum(row['installation']['available'] for row in self.skills), 11)
-        self.assertEqual(self.manifest['inventory']['upstream_entries'], 299)
-        self.assertEqual(self.manifest['inventory']['upstream_repositories'], 34)
+        self.assertEqual(sum(row['installation']['available'] for row in self.skills), 23)
+        self.assertEqual(self.manifest['inventory']['upstream_entries'], 315)
+        self.assertEqual(self.manifest['inventory']['upstream_repositories'], 35)
 
     def test_common_tasks_find_relevant_instructions(self):
         cases = {
@@ -39,6 +39,13 @@ class DiscoveryTests(unittest.TestCase):
             'handle API retries, timeouts and duplicate requests': 'reliable-api-review',
             'review security and software supply-chain risks': 'supply-chain-risk-auditor',
             'discover and update existing agent Skills': 'skill-library-maintenance',
+            'build UI matching an accepted visual concept': 'astra-ui',
+            'design motion and verify frame by frame': 'astra-motion',
+            'plan a big new feature with a short spec': 'astra-spec-first',
+            'verify that a task is done with proof commands': 'astra-verify-done',
+            'refactor or migrate code one theme per pass': 'astra-refactor',
+            'perform a security review and threat model': 'astra-security',
+            'agent instruction evaluation skill evals': 'astra-evals',
         }
         for task, expected in cases.items():
             with self.subTest(task=task):

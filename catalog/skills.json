@@ -1,8 +1,8 @@
 {
-  "version": "0.1.1",
-  "upstream_repositories": 34,
-  "upstream_entries": 299,
-  "bundled": 11,
+  "version": "0.2.0",
+  "upstream_repositories": 35,
+  "upstream_entries": 315,
+  "bundled": 23,
   "entries": [
     {
       "name": "agent-feature-review",
@@ -19,6 +19,230 @@
       ],
       "tree_sha256": "4588622f902952db24a6768290fa249c52d136331f89f9ca48bae44f4f1f6ba5",
       "license": "MIT"
+    },
+    {
+      "name": "astra-code-review",
+      "status": "active",
+      "installable": true,
+      "entry": "skills/astra-code-review/SKILL.md",
+      "description": "Create concise invariant-based code review rules with safe paths, validate them on three changes, and report prioritized findings with file and line evidence.",
+      "tags": [
+        "code-review",
+        "testing",
+        "quality",
+        "workflow"
+      ],
+      "tree_sha256": "1e7428038ff4ebebe5c215a26dcf771a7536418013d0d2380c57b91df0297b7c",
+      "license": "MIT",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "source_path": "skills/astra-code-review/SKILL.md",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-code-review/SKILL.md"
+    },
+    {
+      "name": "astra-motion",
+      "status": "active",
+      "installable": true,
+      "entry": "skills/astra-motion/SKILL.md",
+      "description": "Plan web animation, canvas/WebGL scenes or short videos, build a static frame first, and verify key frames, timing and reduced motion.",
+      "tags": [
+        "design",
+        "motion",
+        "verification",
+        "accessibility"
+      ],
+      "tree_sha256": "fb0497e75f6feb5805daf26edb3260b7a87518831bf3f95974757313235d0991",
+      "license": "MIT",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "source_path": "skills/astra-motion/SKILL.md",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-motion/SKILL.md"
+    },
+    {
+      "name": "astra-refactor",
+      "status": "active",
+      "installable": true,
+      "entry": "skills/astra-refactor/SKILL.md",
+      "description": "Refactor or migrate code safely with one theme per pass, explicit current behavior, a smallest before/after check, and removal of old paths by default.",
+      "tags": [
+        "refactoring",
+        "migration",
+        "testing",
+        "workflow"
+      ],
+      "tree_sha256": "4aeba3835a9906ae661bb5240994ee44ca21797cfa87fe5f0953cba73319a79d",
+      "license": "MIT",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "source_path": "skills/astra-refactor/SKILL.md",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-refactor/SKILL.md"
+    },
+    {
+      "name": "astra-retro",
+      "status": "active",
+      "installable": true,
+      "entry": "skills/astra-retro/SKILL.md",
+      "description": "Run a short retrospective after a repeated agent mistake and propose one concrete line for AGENTS.md with backup and diff.",
+      "tags": [
+        "agent",
+        "maintenance",
+        "workflow"
+      ],
+      "tree_sha256": "2e85b64675a148e817fae412505295eeb4491dcafcaae6551c9149c0921873cd",
+      "license": "MIT",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "source_path": "skills/astra-retro/SKILL.md",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-retro/SKILL.md"
+    },
+    {
+      "name": "astra-security",
+      "status": "active",
+      "installable": true,
+      "entry": "skills/astra-security/SKILL.md",
+      "description": "Draft SECURITY.md and a threat model, run a scoped security review, and document opt-in secret denial, MCP sandboxing and approval rules.",
+      "tags": [
+        "security",
+        "threat-model",
+        "mcp",
+        "workflow"
+      ],
+      "tree_sha256": "784f78e1f75b20cc3ecc08f906fde5a5685fa2045855d7cc54c20f51c62a67d1",
+      "license": "MIT",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "source_path": "skills/astra-security/SKILL.md",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-security/SKILL.md"
+    },
+    {
+      "name": "astra-spec-first",
+      "status": "active",
+      "installable": true,
+      "entry": "skills/astra-spec-first/SKILL.md",
+      "description": "Plan a larger build before writing code by interviewing for requirements, writing a short spec or PLANS.md, mocking up UI as HTML, and building piece by piece.",
+      "tags": [
+        "planning",
+        "architecture",
+        "design",
+        "workflow"
+      ],
+      "tree_sha256": "e6465c2f92b8857cc6daa9d78f90f3f0e9e25e4fc586d8f6764461e4ad31c317",
+      "license": "MIT",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "source_path": "skills/astra-spec-first/SKILL.md",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-spec-first/SKILL.md"
+    },
+    {
+      "name": "astra-subagents",
+      "status": "active",
+      "installable": true,
+      "entry": "skills/astra-subagents/SKILL.md",
+      "description": "Plan bounded parallel work across subagents with one brief per agent, one writer per file, optional worktrees, and evidence-based merging.",
+      "tags": [
+        "agent",
+        "orchestration",
+        "workflow"
+      ],
+      "tree_sha256": "2c31b2cfc8edb714547eefc5de0d7083d54efc37b495ec7594095e4161fef57e",
+      "license": "MIT",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "source_path": "skills/astra-subagents/SKILL.md",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-subagents/SKILL.md"
+    },
+    {
+      "name": "astra-task-brief",
+      "status": "active",
+      "installable": true,
+      "entry": "skills/astra-task-brief/SKILL.md",
+      "description": "Turn a rough request into a structured brief with Goal, Context, Constraints, Done when, a proof command and blocker rules.",
+      "tags": [
+        "planning",
+        "workflow",
+        "verification"
+      ],
+      "tree_sha256": "3f5cc7b342177d3222ccaecef64ddeab7e8d7eebd60d8650d016e4c2df735b9b",
+      "license": "MIT",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "source_path": "skills/astra-task-brief/SKILL.md",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-task-brief/SKILL.md"
+    },
+    {
+      "name": "astra-tune-instructions",
+      "status": "active",
+      "installable": true,
+      "entry": "skills/astra-tune-instructions/SKILL.md",
+      "description": "Audit and trim AGENTS.md, custom instructions and prompts one group of rules at a time, with backups and a diff.",
+      "tags": [
+        "agent",
+        "prompts",
+        "maintenance",
+        "workflow"
+      ],
+      "tree_sha256": "49515ffd86344adb9e8e44bed7aac4d816c7e083567a3d4ec1d60550e4a632dd",
+      "license": "MIT",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "source_path": "skills/astra-tune-instructions/SKILL.md",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-tune-instructions/SKILL.md"
+    },
+    {
+      "name": "astra-ui",
+      "status": "active",
+      "installable": true,
+      "entry": "skills/astra-ui/SKILL.md",
+      "description": "Build UI from an accepted visual concept and compact design system, then verify desktop and mobile renders with a fidelity ledger.",
+      "tags": [
+        "design",
+        "ui",
+        "verification",
+        "accessibility"
+      ],
+      "tree_sha256": "41f0cc61872d56e0726832b3a83db82178638e69fd372475854853edba428cf8",
+      "license": "MIT",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "source_path": "skills/astra-ui/SKILL.md",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-ui/SKILL.md"
+    },
+    {
+      "name": "astra-verify-done",
+      "status": "active",
+      "installable": true,
+      "entry": "skills/astra-verify-done/SKILL.md",
+      "description": "Run a final verification pass against Done when using the real proof command, diff review and an honest coverage note.",
+      "tags": [
+        "verification",
+        "testing",
+        "qa",
+        "workflow"
+      ],
+      "tree_sha256": "a32b8ca64669b03edf020730f7519d038e2c536c05c3c889efe652b4154af2e6",
+      "license": "MIT",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "source_path": "skills/astra-verify-done/SKILL.md",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-verify-done/SKILL.md"
+    },
+    {
+      "name": "astra-wiki",
+      "status": "active",
+      "installable": true,
+      "entry": "skills/astra-wiki/SKILL.md",
+      "description": "Maintain a short repository wiki in docs/wiki (index.md, log.md and topic pages) so new sessions start with prior project context.",
+      "tags": [
+        "documentation",
+        "continuity",
+        "workflow"
+      ],
+      "tree_sha256": "eb22b35571798814bfa57633c82183a04bde87799e51ee4ceb8f6ee2df8d7a98",
+      "license": "MIT",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "source_path": "skills/astra-wiki/SKILL.md",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-wiki/SKILL.md"
     },
     {
       "name": "better-colors",
@@ -444,6 +668,45 @@
       "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/aspnet-core/SKILL.md",
       "status": "conditional",
       "requirements": "Review upstream runtime, provider access, license and task-specific prerequisites before use.",
+      "installable": false
+    },
+    {
+      "name": "astra-evals",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-evals/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-evals/SKILL.md",
+      "status": "conditional",
+      "requirements": "Automated replay and trigger evaluation instructions depend on Codex CLI (`codex exec --worktree --sandbox workspace-write --json`) and consume multiple run budgets. Review and run only in isolated worktrees or clones.",
+      "installable": false
+    },
+    {
+      "name": "astra-overnight",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-overnight/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-overnight/SKILL.md",
+      "status": "conditional",
+      "requirements": "Autonomous multi-commit optimization loop using a dedicated branch, untracked results.tsv, git reset --keep for discards, and Codex /goal token budget controls. Requires explicit authorization, clean tree and read-only evaluator.",
+      "installable": false
+    },
+    {
+      "name": "astra-persistent-mode",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-persistent-mode/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-persistent-mode/SKILL.md",
+      "status": "conditional",
+      "requirements": "Requires Codex CLI 0.178.0+ /goal or /persistent, desktop app Persistent mode, or Responses API beta deadline parameter, plus a verifiable self-check and explicit budget approval. Not available in Antigravity or generic clients.",
+      "installable": false
+    },
+    {
+      "name": "astra-pick-effort",
+      "repository": "51bodila/101-percent-of-astra-6.3",
+      "source_path": "skills/astra-pick-effort/SKILL.md",
+      "source_commit": "9a169a78d07850f09da5a276dd472f3ea27cb02a",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3/blob/9a169a78d07850f09da5a276dd472f3ea27cb02a/skills/astra-pick-effort/SKILL.md",
+      "status": "reference-only",
       "installable": false
     },
     {

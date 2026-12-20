@@ -1,5 +1,5 @@
 {
-  "checkout_version": "0.1.1",
+  "checkout_version": "0.2.0",
   "approved_public_release": {
     "version": "0.1.0",
     "tag": "v0.1.0",
@@ -15,9 +15,9 @@
   },
   "checkout_status": "local candidate",
   "inventory": {
-    "distributed": 11,
-    "upstream_entries": 299,
-    "upstream_repositories": 34
+    "distributed": 23,
+    "upstream_entries": 315,
+    "upstream_repositories": 35
   },
   "provenance": "Package files are listed in catalog/reviewed-packages.json; upstream pins are in catalog/upstream-lock.json."
 }

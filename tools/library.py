@@ -21,6 +21,9 @@ GROUPS = {
     'backend': ('reliable-api-review', 'data-consistency-review'),
     'agent': ('development-routing', 'agent-feature-review'),
     'maintenance': ('skill-library-maintenance',),
+    'planning': ('astra-task-brief', 'astra-spec-first', 'astra-wiki'),
+    'review': ('astra-verify-done', 'astra-code-review', 'astra-refactor', 'astra-security'),
+    'workflow': ('astra-ui', 'astra-motion', 'astra-subagents', 'astra-tune-instructions', 'astra-retro'),
 }
 
 
